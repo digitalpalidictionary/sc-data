@@ -1464,7 +1464,7 @@
   {
     "entry": "abbhāgatānāsanakaṁ",
     "definition": [
-      "abbhāgatāna + āsanakaṁ"
+      "abbhāgatānāsanaka: nt. seat for those who have arrived; chair for guests [abbhāgata + āsanaka]"
     ]
   },
   {
@@ -2631,6 +2631,12 @@
     "definition": [
       "abhi 1: prefix. <b>very; extremely; high</b>",
       "abhi 2: prefix. <b>towards; around; about</b>"
+    ]
+  },
+  {
+    "entry": "abhibbhavitvā",
+    "definition": [
+      "abhibbhavitvā: abs. having overcome; having vanquished; having conquered [abhi + √bhū + a + itvā]"
     ]
   },
   {
@@ -10484,7 +10490,7 @@
   {
     "entry": "abhāsahaṁ",
     "definition": [
-      "abhu + asahaṁ"
+      "abhāsi + ahaṁ"
     ]
   },
   {
@@ -13455,13 +13461,13 @@
   {
     "entry": "accharāgaṇaghositaṁ",
     "definition": [
-      "accharāgaṇa + ghositaṁ"
+      "accharāgaṇaghosita: adj. with the sound of groups of celestial nymphs; resounding with the sound of crowds of female nature divinities [accharāgaṇa + ghosita]"
     ]
   },
   {
     "entry": "accharāgaṇaghosito",
     "definition": [
-      "accharāgaṇa + ghosito"
+      "accharāgaṇaghosita: adj. with the sound of groups of celestial nymphs; resounding with the sound of crowds of female nature divinities [accharāgaṇa + ghosita]"
     ]
   },
   {
@@ -19120,7 +19126,7 @@
   {
     "entry": "adhigayha",
     "definition": [
-      "adhi + gayha"
+      "adhigayha: ger. surpassing; exceeding; transcending [adhi + gah + ya]"
     ]
   },
   {
@@ -23803,7 +23809,7 @@
   {
     "entry": "adātā",
     "definition": [
-      "adātar: masc. miser; selfish person; who doe snot give [√dā]"
+      "adātar: masc. <b>miser; selfish person; who does not give</b>; lit. not giver [na + √dā + tar]"
     ]
   },
   {
@@ -35169,6 +35175,12 @@
     ]
   },
   {
+    "entry": "akathaṅkathissa",
+    "definition": [
+      "akathaṅkathī: adj. <b>not confused; without doubt (about)</b>; lit. not asking how [na + kathaṁ + kathī]"
+    ]
+  },
+  {
     "entry": "akathaṅkathiṁ",
     "definition": [
       "akathaṅkathī: adj. <b>not confused; without doubt (about)</b>; lit. not asking how [na + kathaṁ + kathī]"
@@ -38214,7 +38226,8 @@
   {
     "entry": "akoṭigataṁyeva",
     "definition": [
-      "akoṭigataṁ + eva"
+      "akoṭigataṁ + eva",
+      "akoṭigata: adj. which has not attained its end; which has not taken effect"
     ]
   },
   {
@@ -47339,7 +47352,19 @@
     ]
   },
   {
+    "entry": "anabhāvaṅgatena",
+    "definition": [
+      "anabhāvaṅgata: adj. <b>eradicated; annihilated</b>; lit. gone nonexistent [anabhāvaṁ + gata]"
+    ]
+  },
+  {
     "entry": "anabhāvaṅkataṁ",
+    "definition": [
+      "anabhāvaṅkata: adj. <b>utterly obliterated; totally annihilated</b>; lit. made nonexistent [anabhāvaṁ + kata]"
+    ]
+  },
+  {
+    "entry": "anabhāvaṅkate",
     "definition": [
       "anabhāvaṅkata: adj. <b>utterly obliterated; totally annihilated</b>; lit. made nonexistent [anabhāvaṁ + kata]"
     ]
@@ -53158,7 +53183,7 @@
   {
     "entry": "anekasataṭhānesu",
     "definition": [
-      "anekasata + ṭhānesu"
+      "anekasataṭhāna: nt. many hundreds of places [anekasata + ṭhāna]"
     ]
   },
   {
@@ -54639,6 +54664,12 @@
     "entry": "anikaṭṭhakāyo",
     "definition": [
       "anikaṭṭhakāya: adj. <b>not physically withdrawn; not secluded in body</b> [na + nikaṭṭha + kāya]"
+    ]
+  },
+  {
+    "entry": "anikaṭṭhā",
+    "definition": [
+      "anikaṭṭha: pp. <b>not withdrawn; not gone into seclusion; not on retreat</b>; lit. not dragged down [na + ni + √kas + ta]"
     ]
   },
   {
@@ -65252,6 +65283,12 @@
   },
   {
     "entry": "anupaṭṭhitakāyassati",
+    "definition": [
+      "anupaṭṭhitakāyassati: adj. <b>with body awareness unestablished; with mindfulness of the body not present</b> [anupaṭṭhita + kāyassati]"
+    ]
+  },
+  {
+    "entry": "anupaṭṭhitakāyassatī",
     "definition": [
       "anupaṭṭhitakāyassati: adj. <b>with body awareness unestablished; with mindfulness of the body not present</b> [anupaṭṭhita + kāyassati]"
     ]
@@ -77527,7 +77564,8 @@
   {
     "entry": "aparaṅkārañca",
     "definition": [
-      "aparaṅkāraṁ + ca"
+      "aparaṅkāraṁ + ca",
+      "aparaṅkāra: adj. <b>not done by another; not another's doing</b>; lit. not deed of another [na + paraṁ + kāra]"
     ]
   },
   {
@@ -77538,6 +77576,12 @@
   },
   {
     "entry": "aparaṅkāro",
+    "definition": [
+      "aparaṅkāra: adj. <b>not done by another; not another's doing</b>; lit. not deed of another [na + paraṁ + kāra]"
+    ]
+  },
+  {
+    "entry": "aparaṅkārā",
     "definition": [
       "aparaṅkāra: adj. <b>not done by another; not another's doing</b>; lit. not deed of another [na + paraṁ + kāra]"
     ]
@@ -79136,7 +79180,8 @@
   {
     "entry": "apariyādiṇṇeyeva",
     "definition": [
-      "apariyādiṇṇe + eva"
+      "apariyādiṇṇe + eva",
+      "apariyādiṇṇa: pp. <b>not used up; not exhausted; not consumed; not reached the end</b>; lit. not taken all around [na + pari + √ādā + na]"
     ]
   },
   {
@@ -87619,7 +87664,9 @@
   {
     "entry": "apucchitāniyeva",
     "definition": [
-      "apucchitāni + eva"
+      "apucchitāni + eva",
+      "apucchita 1: pp. enquired after, asked permission [√pucch]",
+      "apucchita 2: pp. not asked [√pucch]"
     ]
   },
   {
@@ -94644,7 +94691,9 @@
   {
     "entry": "asampattaṁyeva",
     "definition": [
-      "asampattaṁ + eva"
+      "asampattaṁ + eva",
+      "asampatta 1: pp. <b>not reached (by)</b> [na + saṁ + pa + √ap + ta]",
+      "asampatta 2: adj. not confused (in mind) [saṁ + pa + √ap]"
     ]
   },
   {
@@ -96368,7 +96417,8 @@
   {
     "entry": "asayaṅkārañca",
     "definition": [
-      "asayaṅkāraṁ + ca"
+      "asayaṅkāraṁ + ca",
+      "asayaṅkāra: adj. <b>not done by oneself; not one's own doing</b>; lit. not own deed [na + sayaṁ + kāra]"
     ]
   },
   {
@@ -96379,6 +96429,12 @@
   },
   {
     "entry": "asayaṅkāro",
+    "definition": [
+      "asayaṅkāra: adj. <b>not done by oneself; not one's own doing</b>; lit. not own deed [na + sayaṁ + kāra]"
+    ]
+  },
+  {
+    "entry": "asayaṅkārā",
     "definition": [
       "asayaṅkāra: adj. <b>not done by oneself; not one's own doing</b>; lit. not own deed [na + sayaṁ + kāra]"
     ]
@@ -97332,6 +97388,12 @@
   },
   {
     "entry": "asaṅkaccikasikkhāpada",
+    "definition": [
+      "asaṅkaccikasikkhāpada: nt. <b>rule about not wearing a vest</b> [asaṅkaccika + sikkhāpada]"
+    ]
+  },
+  {
+    "entry": "asaṅkaccikasikkhāpadaṁ",
     "definition": [
       "asaṅkaccikasikkhāpada: nt. <b>rule about not wearing a vest</b> [asaṅkaccika + sikkhāpada]"
     ]
@@ -123147,7 +123209,7 @@
   {
     "entry": "añjanasavhayaṁ",
     "definition": [
-      "añjana + savhayaṁ"
+      "añjanasavhaya: adj. named Añjana; called Añjana; lit. called collyrium [añjana + savhaya]"
     ]
   },
   {
@@ -127453,7 +127515,8 @@
       "aṅguli 2: fem. toe [√añc]",
       "aṅguli 3: fem. measure of length (7 dhaññamāsa = 1 aṅguli; 12 aṅguli = 1 vidatthi) [√añc]",
       "aṅgulī 1: fem. <b>finger</b> [√añc + ulī]",
-      "aṅgulī 2: fem. <b>toe</b> [√añc + ulī]"
+      "aṅgulī 2: fem. <b>toe</b> [√añc + ulī]",
+      "aṅgulī 3: adj. with fingers; having fingers [√añc + ulī]"
     ]
   },
   {
@@ -127663,7 +127726,8 @@
       "aṅguli 2: fem. toe [√añc]",
       "aṅguli 3: fem. measure of length (7 dhaññamāsa = 1 aṅguli; 12 aṅguli = 1 vidatthi) [√añc]",
       "aṅgulī 1: fem. <b>finger</b> [√añc + ulī]",
-      "aṅgulī 2: fem. <b>toe</b> [√añc + ulī]"
+      "aṅgulī 2: fem. <b>toe</b> [√añc + ulī]",
+      "aṅgulī 3: adj. with fingers; having fingers [√añc + ulī]"
     ]
   },
   {
@@ -127673,7 +127737,8 @@
       "aṅguli 2: fem. toe [√añc]",
       "aṅguli 3: fem. measure of length (7 dhaññamāsa = 1 aṅguli; 12 aṅguli = 1 vidatthi) [√añc]",
       "aṅgulī 1: fem. <b>finger</b> [√añc + ulī]",
-      "aṅgulī 2: fem. <b>toe</b> [√añc + ulī]"
+      "aṅgulī 2: fem. <b>toe</b> [√añc + ulī]",
+      "aṅgulī 3: adj. with fingers; having fingers [√añc + ulī]"
     ]
   },
   {
@@ -127683,7 +127748,8 @@
       "aṅguli 2: fem. toe [√añc]",
       "aṅguli 3: fem. measure of length (7 dhaññamāsa = 1 aṅguli; 12 aṅguli = 1 vidatthi) [√añc]",
       "aṅgulī 1: fem. <b>finger</b> [√añc + ulī]",
-      "aṅgulī 2: fem. <b>toe</b> [√añc + ulī]"
+      "aṅgulī 2: fem. <b>toe</b> [√añc + ulī]",
+      "aṅgulī 3: adj. with fingers; having fingers [√añc + ulī]"
     ]
   },
   {
@@ -127693,7 +127759,8 @@
       "aṅguli 2: fem. toe [√añc]",
       "aṅguli 3: fem. measure of length (7 dhaññamāsa = 1 aṅguli; 12 aṅguli = 1 vidatthi) [√añc]",
       "aṅgulī 1: fem. <b>finger</b> [√añc + ulī]",
-      "aṅgulī 2: fem. <b>toe</b> [√añc + ulī]"
+      "aṅgulī 2: fem. <b>toe</b> [√añc + ulī]",
+      "aṅgulī 3: adj. with fingers; having fingers [√añc + ulī]"
     ]
   },
   {
@@ -130035,6 +130102,12 @@
     "definition": [
       "aṭṭhavīsa: ordin. <b>twenty-eighth (28th)</b> [aṭṭha + vīsā + a]",
       "aṭṭhavīsā: card. twenty-eight (28)"
+    ]
+  },
+  {
+    "entry": "aṭṭhayathābhuccavaṇṇa",
+    "definition": [
+      "aṭṭhayathābhuccavaṇṇā: masc. <b>eight sincere praises; eight true commendations</b> [aṭṭha + yathābhucca + vaṇṇa + ā]"
     ]
   },
   {
@@ -135818,7 +135891,8 @@
   {
     "entry": "balībaddañca",
     "definition": [
-      "balībaddaṁ + ca"
+      "balībaddaṁ + ca",
+      "balībadda: masc. <b>ox; bull</b>"
     ]
   },
   {
@@ -138236,7 +138310,7 @@
   {
     "entry": "bhadditthivimānaṁ",
     "definition": [
-      "bhadda + itthi + vimānaṁ"
+      "bhadda + itthivimānaṁ"
     ]
   },
   {
@@ -139818,6 +139892,12 @@
     ]
   },
   {
+    "entry": "bhajitabbādisutta",
+    "definition": [
+      "bhajitabbādisuttāni: nt. Aṅguttara Nikāya 10.156-166 (AN10.156)"
+    ]
+  },
+  {
     "entry": "bhajitabbāni",
     "definition": [
       "bhajitabba: ptp. <b>should be associated with; should be kept company with; should be adhered to; (comm) should be stuck to</b>; lit. to be associated with [√bhaj + itabba]"
@@ -140130,6 +140210,12 @@
     "entry": "bhallikā",
     "definition": [
       "bhallika: masc. <b>name of a laymen; great disciple of the Buddha; foremost layman in first taking refuge in the Buddha</b>"
+    ]
+  },
+  {
+    "entry": "bhallikādisutta",
+    "definition": [
+      "bhallikādisuttāni: nt. Aṅguttara Nikāya 6.120-139 (AN6.120)"
     ]
   },
   {
@@ -149605,6 +149691,12 @@
     ]
   },
   {
+    "entry": "bhikkhūnī",
+    "definition": [
+      "bhikkhūnī: fem. nun; fully ordained nun [√bhikkh + u + inī]"
+    ]
+  },
+  {
     "entry": "bhikkhūpi",
     "definition": [
       "bhikkhū + api",
@@ -151858,7 +151950,7 @@
   {
     "entry": "bhojanatthike",
     "definition": [
-      "bhoja + natthike"
+      "bhojanatthika: adj. wanting food; seeking a meal [bhojana + atthika]"
     ]
   },
   {
@@ -152744,6 +152836,12 @@
       "bhumma 1: adj. <b>earthly; terrestrial</b> [√bhū + mi + ya]",
       "bhumma 3: adj. having stages or stories [√bhū]",
       "bhumma 5: nt. (gram) locative case [√bhū]"
+    ]
+  },
+  {
+    "entry": "bhumyā",
+    "definition": [
+      "bhumyā: fem. on the ground; on the earth [√bhū + mi + iyā]"
     ]
   },
   {
@@ -153850,13 +153948,13 @@
   {
     "entry": "bhāgaḍḍhabhāgaṁ",
     "definition": [
-      "bhāga + aḍḍha + bhāgaṁ"
+      "bhāgaḍḍhabhāga: masc. half of the share; half portion [bhāga + aḍḍhabhāga]"
     ]
   },
   {
     "entry": "bhāgaḍḍhabhāgena",
     "definition": [
-      "bhāga + aḍḍha + bhāgena"
+      "bhāgaḍḍhabhāga: masc. half of the share; half portion [bhāga + aḍḍhabhāga]"
     ]
   },
   {
@@ -161975,7 +162073,9 @@
   {
     "entry": "brahmacariyesanāyayeva",
     "definition": [
-      "brahmacariyesanāya + eva"
+      "brahmacariyesanāya + eva",
+      "brahmacariyesanā 1: fem. <b>seeking renunciation; seeking a spiritual path</b> [brahmacariya + esanā]",
+      "brahmacariyesanā 2: fem. <b>seeking (false) religious beliefs</b> [brahmacariya + esanā]"
     ]
   },
   {
@@ -165157,7 +165257,7 @@
   {
     "entry": "buddhaapadāna",
     "definition": [
-      "buddha + apadāna"
+      "buddhaapadāna: nt. legends of the Buddhas [buddha + apadāna]"
     ]
   },
   {
@@ -165857,7 +165957,8 @@
   {
     "entry": "buddhapūjaṁyeva",
     "definition": [
-      "buddhapūjaṁ + eva"
+      "buddhapūjaṁ + eva",
+      "buddhapūjā: fem. <b>veneration of the Buddha; offering to the Buddha</b> [buddha + pūjā]"
     ]
   },
   {
@@ -165932,13 +166033,13 @@
   {
     "entry": "buddhasabbaññubhāvapañha",
     "definition": [
-      "buddha + sabbaññu + bhāva + pañha"
+      "buddha + sabbaññubhāva + pañha"
     ]
   },
   {
     "entry": "buddhasabbaññubhāvapañho",
     "definition": [
-      "buddha + sabbaññu + bhāva + pañho"
+      "buddha + sabbaññubhāva + pañho"
     ]
   },
   {
@@ -181083,7 +181184,7 @@
   {
     "entry": "caturitthivimānaṁ",
     "definition": [
-      "catur + itthi + vimānaṁ"
+      "catur + itthivimānaṁ"
     ]
   },
   {
@@ -188340,7 +188441,8 @@
   {
     "entry": "chattappaggahitāpi",
     "definition": [
-      "chattappaggahita + api"
+      "chattappaggahita + api",
+      "chattappaggahita: adj. holding a sunshade [chatta + paggahita]"
     ]
   },
   {
@@ -196090,6 +196192,12 @@
     ]
   },
   {
+    "entry": "codakenaupaṭṭhāpetabbadhamma",
+    "definition": [
+      "codakenaupaṭṭhāpetabbadhammā: masc. matters that should be established by an accuser [codakena + upaṭṭhāpetabba + dhamma + ā]"
+    ]
+  },
+  {
     "entry": "codakenupāli",
     "definition": [
       "codakena + upāli"
@@ -198634,7 +198742,7 @@
   {
     "entry": "cāmaramorahatthehi",
     "definition": [
-      "cāmara + mora + hatthehi"
+      "cāmara + morahatthehi"
     ]
   },
   {
@@ -205900,7 +206008,7 @@
   {
     "entry": "dasahupāgato",
     "definition": [
-      "dasaha + upāgato"
+      "dasahi + upāgato"
     ]
   },
   {
@@ -206894,13 +207002,13 @@
   {
     "entry": "dasaṅguliṁ",
     "definition": [
-      "dasa + aṅguliṁ"
+      "dasaṅgulī: adj. with ten fingers (touching together) [dasa + aṅgulī]"
     ]
   },
   {
     "entry": "dasaṅgulī",
     "definition": [
-      "dasa + aṅgulī"
+      "dasaṅgulī: adj. with ten fingers (touching together) [dasa + aṅgulī]"
     ]
   },
   {
@@ -211245,7 +211353,9 @@
   {
     "entry": "desenteyeva",
     "definition": [
-      "desente + eva"
+      "desente + eva",
+      "desenta 1: prp. <b>preaching; teaching; explaining; pointing out (to)</b> [√dis + *e + nta]",
+      "desenta 2: prp. <b>confessing; admitting (to)</b> [√dis + *e + nta]"
     ]
   },
   {
@@ -215176,7 +215286,8 @@
   {
     "entry": "dhamadhamāiti",
     "definition": [
-      "dhamadhamā + iti"
+      "dhamadhamā + iti",
+      "dhamadhamā: ind. <b>throbbing sound; pulsating roar</b>"
     ]
   },
   {
@@ -234110,6 +234221,12 @@
     ]
   },
   {
+    "entry": "dosaabhiññādisutta",
+    "definition": [
+      "dosaabhiññādisuttāni: nt. <b>Aṅguttara Nikāya 4.304-783 (AN4.304)</b>; lit. discourse on the direct knowledge of hatred, etc. [dosa + abhiññā + ādi + sutta + āni]"
+    ]
+  },
+  {
     "entry": "dosabandhanabaddhā",
     "definition": [
       "dosabandhanabaddha: adj. <b>imprisoned by aversion; held captive by ill-will</b>; lit. bound with the bond of hatred [dosa + bandhanabaddha]"
@@ -243852,6 +243969,12 @@
     ]
   },
   {
+    "entry": "dutiyabāhuppacālakasikkhāpadaṁ",
+    "definition": [
+      "dutiyabāhuppacālakasikkhāpada: nt. <b>Sekhiya 18</b>; lit. second rule about swinging the arms [dutiya + bāhuppacālaka + sikkhāpada]"
+    ]
+  },
+  {
     "entry": "dutiyacakkānuvattanasutta",
     "definition": [
       "dutiyacakkānuvattanasutta: nt. <b>Aṅguttara Nikāya 5.132 (AN5.132)</b>; lit. second discourse on turning the wheel [dutiya + cakkānuvattana + sutta]"
@@ -244332,6 +244455,12 @@
     ]
   },
   {
+    "entry": "dutiyakhambhakatasikkhāpadaṁ",
+    "definition": [
+      "dutiyakhambhakatasikkhāpada: nt. <b>Sekhiya 22</b>; lit. second rule about arms akimbo [dutiya + khambhakata + sikkhāpada]"
+    ]
+  },
+  {
     "entry": "dutiyakhatasutta",
     "definition": [
       "dutiyakhatasutta 1: nt. <b>Aṅguttara Nikāya 3.152 (AN3.152)</b>; lit. second discourse on damaged [dutiyakhata + sutta]",
@@ -244455,6 +244584,12 @@
   },
   {
     "entry": "dutiyakāyappacālakasikkhāpada",
+    "definition": [
+      "dutiyakāyappacālakasikkhāpada: nt. <b>Sekhiya 16</b>; lit. second rule about swaying the body [dutiya + kāyappacālaka + sikkhāpada]"
+    ]
+  },
+  {
+    "entry": "dutiyakāyappacālakasikkhāpadaṁ",
     "definition": [
       "dutiyakāyappacālakasikkhāpada: nt. <b>Sekhiya 16</b>; lit. second rule about swaying the body [dutiya + kāyappacālaka + sikkhāpada]"
     ]
@@ -244644,6 +244779,12 @@
     ]
   },
   {
+    "entry": "dutiyamāravaggo",
+    "definition": [
+      "dutiyamāravagga: masc. <b>Vagga 2 of the Rādhasaṁyuttaṁ (SN23.11-22)</b>; lit. second section on death [dutiya + māra + vagga]"
+    ]
+  },
+  {
     "entry": "dutiyanandikkhayasutta",
     "definition": [
       "dutiyanandikkhayasutta: nt. <b>Saṁyutta Nikāya 22.52 (SN22.52)</b>; lit. second discourse on the destruction of delight [dutiya + nandikkhaya + sutta]"
@@ -244780,7 +244921,19 @@
     ]
   },
   {
+    "entry": "dutiyaoguṇṭhitasikkhāpadaṁ",
+    "definition": [
+      "dutiyaoguṇṭhitasikkhāpada: nt. <b>Sekhiya 24</b>; lit. second rule about a wrapped (head) [dutiya + oguṇṭhita + sikkhāpada]"
+    ]
+  },
+  {
     "entry": "dutiyaokkhittacakkhusikkhāpada",
+    "definition": [
+      "dutiyaokkhittacakkhusikkhāpada: nt. <b>Sekhiya 8</b>; lit. second rule about lowered eyes [dutiya + okkhittacakkhu + sikkhāpada]"
+    ]
+  },
+  {
+    "entry": "dutiyaokkhittacakkhusikkhāpadaṁ",
     "definition": [
       "dutiyaokkhittacakkhusikkhāpada: nt. <b>Sekhiya 8</b>; lit. second rule about lowered eyes [dutiya + okkhittacakkhu + sikkhāpada]"
     ]
@@ -244853,6 +245006,12 @@
   },
   {
     "entry": "dutiyaparimaṇḍalasikkhāpada",
+    "definition": [
+      "dutiyaparimaṇḍalasikkhāpada: nt. <b>Sekhiya 2</b>; lit. second rule about (wearing the robe) evenly all around [dutiya + parimaṇḍala + sikkhāpada]"
+    ]
+  },
+  {
+    "entry": "dutiyaparimaṇḍalasikkhāpadaṁ",
     "definition": [
       "dutiyaparimaṇḍalasikkhāpada: nt. <b>Sekhiya 2</b>; lit. second rule about (wearing the robe) evenly all around [dutiya + parimaṇḍala + sikkhāpada]"
     ]
@@ -245542,7 +245701,19 @@
     ]
   },
   {
+    "entry": "dutiyasuppaṭicchannasikkhāpadaṁ",
+    "definition": [
+      "dutiyasuppaṭicchannasikkhāpada: nt. <b>Sekhiya 4</b>; lit. second rule about being well covered [dutiya + suppaṭicchanna + sikkhāpada]"
+    ]
+  },
+  {
     "entry": "dutiyasusaṁvutasikkhāpada",
+    "definition": [
+      "dutiyasusaṁvutasikkhāpada: nt. <b>Sekhiya 6</b>; lit. second rule about being well restrained [dutiya + susaṁvuta + sikkhāpada]"
+    ]
+  },
+  {
+    "entry": "dutiyasusaṁvutasikkhāpadaṁ",
     "definition": [
       "dutiyasusaṁvutasikkhāpada: nt. <b>Sekhiya 6</b>; lit. second rule about being well restrained [dutiya + susaṁvuta + sikkhāpada]"
     ]
@@ -245631,6 +245802,12 @@
     ]
   },
   {
+    "entry": "dutiyasīsappacālakasikkhāpadaṁ",
+    "definition": [
+      "dutiyasīsappacālakasikkhāpada: nt. <b>Sekhiya 20</b>; lit. second rule about swaying the head [dutiya + sīsappacālaka + sikkhāpada]"
+    ]
+  },
+  {
     "entry": "dutiyasūcilomasutta",
     "definition": [
       "dutiyasūcilomasutta: nt. <b>Saṁyutta Nikāya 19.9 (SN19.9)</b>; lit. second discourse on having needles as hair [dutiya + sūciloma + sutta]"
@@ -245679,6 +245856,12 @@
     ]
   },
   {
+    "entry": "dutiyauccasaddasikkhāpadaṁ",
+    "definition": [
+      "dutiyauccasaddasikkhāpada: nt. <b>Sekhiya 14</b>; lit. second rule about (making a) loud noise [dutiya + uccasadda + sikkhāpada]"
+    ]
+  },
+  {
     "entry": "dutiyauccārachaḍḍanasikkhāpada",
     "definition": [
       "dutiyauccārachaḍḍanasikkhāpada: nt. <b>second rule about throwing away excrement</b> [dutiya + uccāra + chaḍḍana + sikkhāpada]"
@@ -245703,7 +245886,19 @@
     ]
   },
   {
+    "entry": "dutiyaujjagghikasikkhāpadaṁ",
+    "definition": [
+      "dutiyaujjagghikasikkhāpada: nt. <b>Sekhiya 12</b>; lit. second rule about laughing out loud [dutiya + ujjagghikā + sikkhāpada]"
+    ]
+  },
+  {
     "entry": "dutiyaukkhittakasikkhāpada",
+    "definition": [
+      "dutiyaukkhittakasikkhāpada: nt. <b>Sekhiya 10</b>; lit. second rule about hitched up (robes) [dutiya + ukkhittaka + sikkhāpada]"
+    ]
+  },
+  {
+    "entry": "dutiyaukkhittakasikkhāpadaṁ",
     "definition": [
       "dutiyaukkhittakasikkhāpada: nt. <b>Sekhiya 10</b>; lit. second rule about hitched up (robes) [dutiya + ukkhittaka + sikkhāpada]"
     ]
@@ -251448,7 +251643,8 @@
     "definition": [
       "dāsaṁ + api",
       "dāsa 1: masc. <b>slave; servant</b>",
-      "dāsa 2: masc. <b>savage; barbarian; heathen</b>"
+      "dāsa 2: masc. <b>savage; barbarian; heathen</b>",
+      "dāsi: aor. gave; offered (to) [√dā + si]"
     ]
   },
   {
@@ -251548,6 +251744,7 @@
   {
     "entry": "dāsi",
     "definition": [
+      "dāsi: aor. gave; offered (to) [√dā + si]",
       "dāsī: fem. <b>maid; maidservant; female slave</b> [dāsa + ī]"
     ]
   },
@@ -251640,6 +251837,7 @@
     "entry": "dāsimpi",
     "definition": [
       "dāsiṁ + api",
+      "dāsi: aor. gave; offered (to) [√dā + si]",
       "dāsī: fem. <b>maid; maidservant; female slave</b> [dāsa + ī]"
     ]
   },
@@ -251737,12 +251935,14 @@
     "entry": "dāsiñca",
     "definition": [
       "dāsiṁ + ca",
+      "dāsi: aor. gave; offered (to) [√dā + si]",
       "dāsī: fem. <b>maid; maidservant; female slave</b> [dāsa + ī]"
     ]
   },
   {
     "entry": "dāsiṁ",
     "definition": [
+      "dāsi: aor. gave; offered (to) [√dā + si]",
       "dāsī: fem. <b>maid; maidservant; female slave</b> [dāsa + ī]"
     ]
   },
@@ -251820,6 +252020,7 @@
       "da 1.1: adj. <b>giving; offering; bestowing</b> [√dā + a]",
       "dāsa 1: masc. <b>slave; servant</b>",
       "dāsa 2: masc. <b>savage; barbarian; heathen</b>",
+      "dāsi: aor. gave; offered (to) [√dā + si]",
       "dāsī: fem. <b>maid; maidservant; female slave</b> [dāsa + ī]"
     ]
   },
@@ -251828,7 +252029,8 @@
     "definition": [
       "dāsa + iti",
       "dāsa 1: masc. <b>slave; servant</b>",
-      "dāsa 2: masc. <b>savage; barbarian; heathen</b>"
+      "dāsa 2: masc. <b>savage; barbarian; heathen</b>",
+      "dāsi: aor. gave; offered (to) [√dā + si]"
     ]
   },
   {
@@ -251891,6 +252093,7 @@
       "dāsa + iti",
       "dāsa 1: masc. <b>slave; servant</b>",
       "dāsa 2: masc. <b>savage; barbarian; heathen</b>",
+      "dāsi: aor. gave; offered (to) [√dā + si]",
       "dāsī: fem. <b>maid; maidservant; female slave</b> [dāsa + ī]"
     ]
   },
@@ -254046,6 +254249,12 @@
     "definition": [
       "dīyati + iti",
       "dīyati: pr. <b>is given; is offered</b> [√dā + īya + ti]"
+    ]
+  },
+  {
+    "entry": "dīyatū",
+    "definition": [
+      "dīyatū: imp. it must be given!; it should be offered! [√dā + īya + tu]"
     ]
   },
   {
@@ -256496,7 +256705,8 @@
   {
     "entry": "ekakoyeva",
     "definition": [
-      "ekako + eva"
+      "ekako + eva",
+      "ekaka 1: adj. <b>alone; solitary</b> [eka + ka]"
     ]
   },
   {
@@ -258090,7 +258300,8 @@
   {
     "entry": "ekarasāyeva",
     "definition": [
-      "ekarasāya + eva"
+      "ekarasāya + eva",
+      "ekarasa: adj. <b>having one taste; with a single flavour</b> [eka + rasa]"
     ]
   },
   {
@@ -259776,6 +259987,12 @@
     ]
   },
   {
+    "entry": "ekaṁsikadhammā",
+    "definition": [
+      "ekaṁsikadhamma: masc. <b>certain matter</b> [ekaṁsika + dhamma]"
+    ]
+  },
+  {
     "entry": "ekaṁsikaṁ",
     "definition": [
       "ekaṁsika 1.1: adj. <b>definite; sure; certain</b>; lit. one part [eka + aṁsa + ika]",
@@ -259920,7 +260137,7 @@
   {
     "entry": "ekekaleḍḍukamadaṁsu",
     "definition": [
-      "ekeka + leḍḍu + kami + adaṁsu"
+      "ekeka + leḍḍu + kama + daṁsu"
     ]
   },
   {
@@ -264014,7 +264231,8 @@
   {
     "entry": "evambandhanīyoti",
     "definition": [
-      "evambandhanīyo + iti"
+      "evambandhanīyo + iti",
+      "evambandhanīya: adj. <b>so captivating; so bewitching; so enchanting</b>; lit. so binding [evaṁ + bandhanīya]"
     ]
   },
   {
@@ -265368,6 +265586,12 @@
     ]
   },
   {
+    "entry": "evaṁvihārīhi",
+    "definition": [
+      "evaṁvihārī: adj. <b>who lives in this way; living like this</b> [evaṁ + vihārī]"
+    ]
+  },
+  {
     "entry": "evaṁvimuttacittaṁ",
     "definition": [
       "evaṁvimuttacitta: adj. <b>with mind liberated in such a way; with such kind of emancipated heart</b> [evaṁ + vimuttacitta]"
@@ -265479,9 +265703,39 @@
     ]
   },
   {
+    "entry": "evaṅgahitā",
+    "definition": [
+      "evaṅgahita: adj. <b>held in such a way; thus grasped onto</b> [evaṁ + gahita]"
+    ]
+  },
+  {
+    "entry": "evaṅgahitānaṁ",
+    "definition": [
+      "evaṅgahita: adj. <b>held in such a way; thus grasped onto</b> [evaṁ + gahita]"
+    ]
+  },
+  {
     "entry": "evaṅganthitā",
     "definition": [
       "evaṁ + ganthitā"
+    ]
+  },
+  {
+    "entry": "evaṅgataṁ",
+    "definition": [
+      "evaṅgata: adj. <b>in such a state; of such kind</b> [evaṁ + gata]"
+    ]
+  },
+  {
+    "entry": "evaṅgatikā",
+    "definition": [
+      "evaṅgatika: adj. <b>having such a course; with a path like this</b> [evaṁ + gatika]"
+    ]
+  },
+  {
+    "entry": "evaṅgatāni",
+    "definition": [
+      "evaṅgata: adj. <b>in such a state; of such kind</b> [evaṁ + gata]"
     ]
   },
   {
@@ -265511,9 +265765,21 @@
     ]
   },
   {
+    "entry": "evaṅkamanīyo",
+    "definition": [
+      "evaṅkamanīya: adj. <b>so desirable; so adorable; so enticing</b> [evaṁ + kamanīya]"
+    ]
+  },
+  {
     "entry": "evaṅkaro",
     "definition": [
       "eva + aṅka + aro"
+    ]
+  },
+  {
+    "entry": "evaṅkaṭukaṁ",
+    "definition": [
+      "evaṅkaṭuka: adj. <b>so severe; as painful as</b> [evaṁ + kaṭuka]"
     ]
   },
   {
@@ -265532,6 +265798,18 @@
     "entry": "evaṅkhantikā",
     "definition": [
       "evaṁ + khantikā"
+    ]
+  },
+  {
+    "entry": "evaṅkāmā",
+    "definition": [
+      "evaṅkāma: adj. <b>having such desire; with such wish</b> [evaṁ + kāma]"
+    ]
+  },
+  {
+    "entry": "evaṅkāmānaṁ",
+    "definition": [
+      "evaṅkāma: adj. <b>having such desire; with such wish</b> [evaṁ + kāma]"
     ]
   },
   {
@@ -266147,6 +266425,12 @@
     "entry": "gabbhavīso",
     "definition": [
       "gabbhavīsa: adj. <b>twenty years old since conception</b>; lit. womb twenty [gabbha + vīsa]"
+    ]
+  },
+  {
+    "entry": "gabbhavīsūpasampadānujānana",
+    "definition": [
+      "gabbhavīsūpasampadānujānanā: fem. <b>permitting full ordination twenty years after conception</b> [gabbha + vīsā + upasampadā + anujānanā]"
     ]
   },
   {
@@ -271606,7 +271890,9 @@
   {
     "entry": "gandhoyeva",
     "definition": [
-      "gandho + eva"
+      "gandho + eva",
+      "gandha 1: masc. <b>smell; scent; odour</b> [√ghā + na]",
+      "gandha 2: masc. <b>perfume; fragrance; scent</b> [√ghā + na]"
     ]
   },
   {
@@ -277071,7 +277357,7 @@
   {
     "entry": "gedhitamano",
     "definition": [
-      "gedhita + mano"
+      "gedhitamana: adj. with a mind greedy (for); mentally attached (to) [gedhita + mana]"
     ]
   },
   {
@@ -280602,6 +280888,12 @@
     "entry": "gihiveyyāvaccaṁ",
     "definition": [
       "gihiveyyāvacca: nt. <b>domestic service; assistance to householders</b> [gihī + veyyāvacca]"
+    ]
+  },
+  {
+    "entry": "gihivikataanujānana",
+    "definition": [
+      "gihivikataanujānanā: fem. permitting what belongs to a householder [gihī + vikata + anujānanā]"
     ]
   },
   {
@@ -284662,6 +284954,12 @@
     "definition": [
       "gotta 1: nt. <b>family clan; ancestry; lineage; descent</b>; lit. cow pen [go + tta]",
       "gotta 2: adj. <b>belonging to a family clan; of lineage</b> [go + tta]"
+    ]
+  },
+  {
+    "entry": "gottenaanussāvanānujānana",
+    "definition": [
+      "gottenaanussāvanānujānanā: fem. permitting to make proclamations using the family name [gottena + anussāvana + anujānanā]"
     ]
   },
   {
@@ -302175,7 +302473,8 @@
   {
     "entry": "idhāgatosi",
     "definition": [
-      "idhāgato + asi"
+      "idhāgato + asi",
+      "idhāgatosi: sandhi. you have come here [idha + āgato + asi]"
     ]
   },
   {
@@ -307466,19 +307765,19 @@
   {
     "entry": "itthivimāna",
     "definition": [
-      "itthi + vimāna"
+      "itthivimāna: nt. story of the woman's mansion [itthi + vimāna]"
     ]
   },
   {
     "entry": "itthivimānaṁ",
     "definition": [
-      "itthi + vimānaṁ"
+      "itthivimāna: nt. story of the woman's mansion [itthi + vimāna]"
     ]
   },
   {
     "entry": "itthivimāne",
     "definition": [
-      "itthi + vimāne"
+      "itthivimāna: nt. story of the woman's mansion [itthi + vimāna]"
     ]
   },
   {
@@ -311147,7 +311446,13 @@
   {
     "entry": "janeyeva",
     "definition": [
-      "jane + eva"
+      "jane + eva",
+      "jana 1: masc. <b>man; person; fellow</b> [√jan + a]",
+      "jana 2: masc. <b>men; people; population</b> [√jan + a]",
+      "jana 3: nt. <b>in reference to SN1.57 Tatiyajanasutta</b>; lit. men; people [√jan + a]",
+      "janā: masc. <b>men; people; population</b> [√jan + a + ā]",
+      "janeti 1: pr. <b>generates; produces</b>; lit. causes to be born [√jan + *e + ti]",
+      "janeti 2: pr. <b>gives birth (to)</b>; lit. causes to be born [√jan + *e + ti]"
     ]
   },
   {
@@ -315712,7 +316017,8 @@
   {
     "entry": "jighacchāyayeva",
     "definition": [
-      "jighacchāya + eva"
+      "jighacchāya + eva",
+      "jighacchā: fem. <b>hunger</b>; lit. wanting to eat [√ghas + sa + ā]"
     ]
   },
   {
@@ -325846,9 +326152,15 @@
     ]
   },
   {
+    "entry": "kakkārikadāyikāvimānavatthu",
+    "definition": [
+      "kakkārika + dāyikā + vimānavatthu"
+    ]
+  },
+  {
     "entry": "kakkārikaṁ",
     "definition": [
-      "kakkāri + kaṁ"
+      "kakkārika: nt. wax gourd; Benincasa hispida"
     ]
   },
   {
@@ -326708,7 +327020,7 @@
   {
     "entry": "kaliṅgaraṭṭhavisayā",
     "definition": [
-      "kaliṅgaraṭṭha + visayā"
+      "kaliṅgaraṭṭhavisaya: adj. from the realm of Kaliṅga; from the Kaliṅga kingdom [kaliṅgaraṭṭha + visaya]"
     ]
   },
   {
@@ -330739,6 +331051,12 @@
     ]
   },
   {
+    "entry": "kampalā",
+    "definition": [
+      "kampala: masc. woollen goods; woollen blanket; woollen cloth"
+    ]
+  },
+  {
     "entry": "kampamānaṁ",
     "definition": [
       "kampamāna 1: prp. <b>shaking; trembling</b> [√kamp + a + māna]",
@@ -330923,7 +331241,7 @@
   {
     "entry": "kanakamayasaṅghāṭaṁ",
     "definition": [
-      "kanaka + maya + saṅghāṭaṁ"
+      "kanakamayasaṅghāṭa: adj. with golden beams; lit. joins made of gold [kanakamaya + saṅghāṭa]"
     ]
   },
   {
@@ -338761,6 +339079,18 @@
     ]
   },
   {
+    "entry": "kathaṅgotto",
+    "definition": [
+      "kathaṅgotta: adj. belonging to what family clan?"
+    ]
+  },
+  {
+    "entry": "kathaṅgottā",
+    "definition": [
+      "kathaṅgotta: adj. belonging to what family clan?"
+    ]
+  },
+  {
     "entry": "kathaṅkaro",
     "definition": [
       "kathaṅkara: adj. how acting"
@@ -340567,7 +340897,14 @@
   {
     "entry": "kattāraṁyeva",
     "definition": [
-      "kattāraṁ + eva"
+      "kattāraṁ + eva",
+      "kattar 1: masc. <b>doer; agent; who performs</b> [√kar + tar]",
+      "kattar 2: masc. <b>creator; maker</b> [√kar + tar]",
+      "kattar 3: masc. <b>(of a talk) speaker</b>; lit. doer; maker [√kar + tar]",
+      "kattar 4: masc. <b>author; composer; writer</b>; lit. doer; maker [√kar + tar]",
+      "kattar 5: masc. <b>makes; who makes</b>; lit. doer; maker [√kar + tar]",
+      "kattar 6: masc. <b>(gram) agent; subject of the verb</b>; lit. doer; maker [√kar + tar]",
+      "kattar 7: masc. <b>(gram) active voice</b> [√kar + tar]"
     ]
   },
   {
@@ -340940,6 +341277,12 @@
     "entry": "kavacamabbhutaṁ",
     "definition": [
       "kavacaṁ + abbhutaṁ"
+    ]
+  },
+  {
+    "entry": "kavacamabhihessati",
+    "definition": [
+      "kavacaṁ + abhihessati"
     ]
   },
   {
@@ -344046,7 +344389,8 @@
   {
     "entry": "kaṇṇasandhovikampi",
     "definition": [
-      "kaṇṇasandhovikaṁ + api"
+      "kaṇṇasandhovikaṁ + api",
+      "kaṇṇasandhovikā: fem. <b>ear washing game</b> [kaṇṇa + sandhovikā]"
     ]
   },
   {
@@ -344708,7 +345052,7 @@
   {
     "entry": "kaṭhinabhūmiyā",
     "definition": [
-      "kaṭhina + bhūmiyā"
+      "kaṭhinabhūmi: fem. hard ground; rough earth [kaṭhina + bhūmi]"
     ]
   },
   {
@@ -349068,6 +349412,12 @@
     ]
   },
   {
+    "entry": "kharakambalakaṁ",
+    "definition": [
+      "kharakambalaka: adj. <b>made from coarse wool</b> [khara + kambala + ka]"
+    ]
+  },
+  {
     "entry": "kharakambalakoti",
     "definition": [
       "kharakambalako + iti",
@@ -349826,7 +350176,10 @@
   {
     "entry": "khattiyesuyeva",
     "definition": [
-      "khattiyesu + eva"
+      "khattiyesu + eva",
+      "khattiya 1: adj. <b>of the warrior caste; of high-caste; noble</b>",
+      "khattiya 2: masc. <b>man of the warrior caste; high-caste man; nobleman</b>",
+      "khattiya 3: masc. <b>prince; king's son</b>"
     ]
   },
   {
@@ -350873,7 +351226,8 @@
   {
     "entry": "khaṇḍahāloyeva",
     "definition": [
-      "khaṇḍahālo + eva"
+      "khaṇḍahālo + eva",
+      "khaṇḍahāla: masc. <b>name of a Brahman in a Jātaka story; former birth of Devadatta</b>"
     ]
   },
   {
@@ -351761,7 +352115,7 @@
   {
     "entry": "khettavaruttamaṁ",
     "definition": [
-      "khetta + varuttamaṁ"
+      "khettavaruttama: nt. supreme excellent field [khetta + varuttama]"
     ]
   },
   {
@@ -356072,25 +356426,26 @@
   {
     "entry": "khīṇāyukassa",
     "definition": [
-      "khīṇa + āyukassa"
+      "khīṇāyuka: adj. whose lifespan has exhausted; whose life has come to an end [khīṇa + āyuka]"
     ]
   },
   {
     "entry": "khīṇāyukañca",
     "definition": [
-      "khīṇa + āyu + kañca"
+      "khīṇāyukaṁ + ca",
+      "khīṇāyuka: adj. whose lifespan has exhausted; whose life has come to an end [khīṇa + āyuka]"
     ]
   },
   {
     "entry": "khīṇāyukaṁ",
     "definition": [
-      "khīṇa + āyukaṁ"
+      "khīṇāyuka: adj. whose lifespan has exhausted; whose life has come to an end [khīṇa + āyuka]"
     ]
   },
   {
     "entry": "khīṇāyuko",
     "definition": [
-      "khīṇa + āyuko"
+      "khīṇāyuka: adj. whose lifespan has exhausted; whose life has come to an end [khīṇa + āyuka]"
     ]
   },
   {
@@ -360419,6 +360774,12 @@
     ]
   },
   {
+    "entry": "kiñcilesasikkhāpadaṁ",
+    "definition": [
+      "kiñcilesasikkhāpada: nt. <b>rule about (accusing someone of pārājika) on some pretext; Saṅghādisesa 9</b> [kiñci + lesa + sikkhāpada]"
+    ]
+  },
+  {
     "entry": "kiñcilesañca",
     "definition": [
       "kiñcilesaṁ + ca",
@@ -361398,6 +361759,12 @@
     ]
   },
   {
+    "entry": "kiṅgatikā",
+    "definition": [
+      "kiṅgatika: adj. <b>having what destination? going to what? going where?</b> [kiṁ + gatika]"
+    ]
+  },
+  {
     "entry": "kiṅkaraṇīyesu",
     "definition": [
       "kiṅkaraṇīya: nt. <b>thing which must be done; task to be performed; duties to be done</b> [kiṁ + karaṇīya]"
@@ -361548,6 +361915,12 @@
     "entry": "kiṅkusalānuesī",
     "definition": [
       "kiṅkusalānuesī: adj. <b>seeking what is good</b> [kiṁ + kusala + anuesī]"
+    ]
+  },
+  {
+    "entry": "kiṅkārapaṭissāviniyo",
+    "definition": [
+      "kiṅkārapaṭissāvī: adj. <b>willing and able; agreeing to do what the other wants; following instructions obediently</b>; lit. what deed agreeing [kiṁ + kāra + paṭissāvī]"
     ]
   },
   {
@@ -362782,6 +363155,12 @@
     ]
   },
   {
+    "entry": "kolaṅkolena",
+    "definition": [
+      "kolaṅkola: masc. <b>stream-enterer who returns to the human state two or three times</b>; lit. family to family [kolaṁ + kola]"
+    ]
+  },
+  {
     "entry": "kolaṅkolo",
     "definition": [
       "kolaṅkola: masc. <b>stream-enterer who returns to the human state two or three times</b>; lit. family to family [kolaṁ + kola]"
@@ -363382,7 +363761,7 @@
   {
     "entry": "kopāhanā",
     "definition": [
-      "kopā + hanā"
+      "ko + upāhanā"
     ]
   },
   {
@@ -370590,13 +370969,13 @@
   {
     "entry": "kururājacariya",
     "definition": [
-      "kuru + rāja + cariya"
+      "kururājacariyā: fem. conduct of the king of Kuru [kuru + rāja + cariyā]"
     ]
   },
   {
     "entry": "kururājacariyaṁ",
     "definition": [
-      "kuru + rāja + cariyaṁ"
+      "kururājacariyā: fem. conduct of the king of Kuru [kuru + rāja + cariyā]"
     ]
   },
   {
@@ -372042,7 +372421,7 @@
   {
     "entry": "kusaṭṭhakadāyakattherassāpadānaṁ",
     "definition": [
-      "kusaṭṭhaka + dāyaka + therassāpadānaṁ"
+      "kusaṭṭhakadāyakattherassāpadāna: nt. legend of the elder who gave eight food tickets [kusaṭṭhaka + dāyaka + therassāpadāna]"
     ]
   },
   {
@@ -373860,6 +374239,12 @@
     "entry": "kuṭikaṇṇassa",
     "definition": [
       "kuṭikaṇṇa: masc. <b>name of an arahant monk; great disciple of the Buddha; foremost monk in eloquence; Soṇa Kuṭikaṇṇa</b>; lit. crooked ear; (comm) earrings worth ten billion [kuṭi + kaṇṇa]"
+    ]
+  },
+  {
+    "entry": "kuṭikaṇṇatthero",
+    "definition": [
+      "kuṭikaṇṇatthera: masc. <b>name of an arahant monk; great disciple of the Buddha; foremost monk in eloquence; Soṇa Kuṭikaṇṇa</b>; lit. elder crooked ear; (comm) elder with earrings worth ten billion [kuṭikaṇṇa + thera]"
     ]
   },
   {
@@ -376692,6 +377077,12 @@
     "entry": "kāmaguṇettha",
     "definition": [
       "kāmaguṇe + ittha"
+    ]
+  },
+  {
+    "entry": "kāmaguṇike",
+    "definition": [
+      "kāmaguṇika: adj. <b>related to the pleasure of the senses; concerning the kinds of sensual stimulation</b>; lit. related to strings of sensual desire [kāma + guṇa + ika]"
     ]
   },
   {
@@ -400179,6 +400570,12 @@
     ]
   },
   {
+    "entry": "maghadevaambavanaṁ",
+    "definition": [
+      "maghadevaambavana: nt. <b>name of a monastery</b>; lit. Maghadeva's mango grove [maghadeva + ambavana]"
+    ]
+  },
+  {
     "entry": "maghadevaambavane",
     "definition": [
       "maghadevaambavana: nt. <b>name of a monastery</b>; lit. Maghadeva's mango grove [maghadeva + ambavana]"
@@ -402769,6 +403166,12 @@
     ]
   },
   {
+    "entry": "mahābhiññāpattānaṁ",
+    "definition": [
+      "mahābhiññāpatta: adj. <b>attained powerful direct knowledge; reached profound higher understanding; (comm) recollected more than one hundred thousand aeons more than an incalculable</b>; lit. reached great higher knowledge [mahābhiñña + patta]"
+    ]
+  },
+  {
     "entry": "mahābhogakulā",
     "definition": [
       "mahābhogakula: nt. <b>wealthy family; rich family</b>; lit. great wealth family [mahā + bhoga + kula]"
@@ -403446,7 +403849,7 @@
   {
     "entry": "mahāgamaṁ",
     "definition": [
-      "mahā + gamaṁ"
+      "mahāgama: adj. with a great yield; having a massive harvest [mahā + āgama]"
     ]
   },
   {
@@ -407708,13 +408111,13 @@
   {
     "entry": "mahāsudassanacariya",
     "definition": [
-      "mahāsudassana + cariya"
+      "mahāsudassanacariyā: fem. conduct of Mahāsudassana [mahāsudassana + cariyā]"
     ]
   },
   {
     "entry": "mahāsudassanacariyaṁ",
     "definition": [
-      "mahāsudassana + cariyaṁ"
+      "mahāsudassanacariyā: fem. conduct of Mahāsudassana [mahāsudassana + cariyā]"
     ]
   },
   {
@@ -411416,19 +411819,19 @@
   {
     "entry": "malyadhare",
     "definition": [
-      "male + adhare"
+      "malyadhara: adj. wearing garlands; garlanded [malya + dhara]"
     ]
   },
   {
     "entry": "malyadharo",
     "definition": [
-      "male + adharo"
+      "malyadhara: adj. wearing garlands; garlanded [malya + dhara]"
     ]
   },
   {
     "entry": "malyadāmehi",
     "definition": [
-      "male + adāma + ehi"
+      "malya + dāmehi"
     ]
   },
   {
@@ -412649,7 +413052,8 @@
   {
     "entry": "manasikāroyeva",
     "definition": [
-      "manasikāro + eva"
+      "manasikāro + eva",
+      "manasikāra: masc. <b>attention (to); bringing-to-mind; observation; noticing; focusing</b>; lit. making in mind [manasi + kāra]"
     ]
   },
   {
@@ -422228,13 +422632,13 @@
   {
     "entry": "maṅgalasammataṁ",
     "definition": [
-      "maṅgala + sammataṁ"
+      "maṅgalasammata: adj. considered auspicious; regarded as a blessing [maṅgala + sammata]"
     ]
   },
   {
     "entry": "maṅgalasampannaṁ",
     "definition": [
-      "maṅgala + sampannaṁ"
+      "maṅgalasampanna: adj. endowed with auspicious qualities [maṅgala + sampanna]"
     ]
   },
   {
@@ -429977,6 +430381,12 @@
     ]
   },
   {
+    "entry": "moggallānavaggo",
+    "definition": [
+      "moggallānavagga: masc. <b>Vagga 1 of the Moggallānasaṁyutta (SN40.1-11)</b>; lit. section on Moggallāna [moggallāna + vagga]"
+    ]
+  },
+  {
     "entry": "moggallānañca",
     "definition": [
       "moggallānaṁ + ca",
@@ -431578,55 +431988,55 @@
   {
     "entry": "morahattha",
     "definition": [
-      "mora + hattha"
+      "morahattha: masc. fan made of peacocks' feathers; lit. peacock hand [mora + hattha]"
     ]
   },
   {
     "entry": "morahatthacāmara",
     "definition": [
-      "mora + hattha + cāmara"
+      "morahattha + cāmara"
     ]
   },
   {
     "entry": "morahatthadāyikāvimānavatthu",
     "definition": [
-      "mora + hattha + dāyikā + vimānavatthu"
+      "morahattha + dāyikā + vimānavatthu"
     ]
   },
   {
     "entry": "morahatthamadāsahaṁ",
     "definition": [
-      "mora + hattha + madī + asahaṁ"
+      "morahattha + madī + asahaṁ"
     ]
   },
   {
     "entry": "morahatthassidaṁ",
     "definition": [
-      "mora + hatthassa + idaṁ"
+      "morahatthassa + idaṁ"
     ]
   },
   {
     "entry": "morahatthaṁ",
     "definition": [
-      "mora + hatthaṁ"
+      "morahattha: masc. fan made of peacocks' feathers; lit. peacock hand [mora + hattha]"
     ]
   },
   {
     "entry": "morahatthe",
     "definition": [
-      "mora + hatthe"
+      "morahattha: masc. fan made of peacocks' feathers; lit. peacock hand [mora + hattha]"
     ]
   },
   {
     "entry": "morahatthehi",
     "definition": [
-      "mora + hatthehi"
+      "morahattha: masc. fan made of peacocks' feathers; lit. peacock hand [mora + hattha]"
     ]
   },
   {
     "entry": "morahatthena",
     "definition": [
-      "mora + hatthena"
+      "morahattha: masc. fan made of peacocks' feathers; lit. peacock hand [mora + hattha]"
     ]
   },
   {
@@ -431650,7 +432060,7 @@
   {
     "entry": "morahattho",
     "definition": [
-      "mora + hattho"
+      "morahattha: masc. fan made of peacocks' feathers; lit. peacock hand [mora + hattha]"
     ]
   },
   {
@@ -432735,6 +433145,12 @@
     "entry": "muddikābījaṁ",
     "definition": [
       "muddikābīja: nt. <b>grape seed</b> [muddikā + bīja]"
+    ]
+  },
+  {
+    "entry": "muddikāmo",
+    "definition": [
+      "muddikāma: adj. wanting the royal seal [muddikā + kāma]"
     ]
   },
   {
@@ -436484,6 +436900,12 @@
     ]
   },
   {
+    "entry": "muḷhassa",
+    "definition": [
+      "muḷha: pp. who is lost; who is disoriented; (comm) who has lost one's bearings; lit. confused [√muh + ta]"
+    ]
+  },
+  {
     "entry": "muḷāla",
     "definition": [
       "muḷāla: nt. <b>edible root of the lotus plant</b>"
@@ -437398,6 +437820,12 @@
     "entry": "mālakārakā",
     "definition": [
       "māla + kārakā"
+    ]
+  },
+  {
+    "entry": "mālakārā",
+    "definition": [
+      "mālakāra: masc. <b>florist; garland maker; wreath maker</b> [mālā + kāra]"
     ]
   },
   {
@@ -442449,6 +442877,18 @@
     ]
   },
   {
+    "entry": "māyyā",
+    "definition": [
+      "mā + ayyā"
+    ]
+  },
+  {
+    "entry": "māyyānampi",
+    "definition": [
+      "mā + ayyānaṁ + api"
+    ]
+  },
+  {
     "entry": "māyyāyo",
     "definition": [
       "māye + ayo"
@@ -444460,19 +444900,20 @@
   {
     "entry": "nabhamuggataṁ",
     "definition": [
-      "nabhaṁ + uggataṁ"
+      "nabhamuggata: adj. high in the sky; lit. gone up to the sky [nabhaṁ + uggata]"
     ]
   },
   {
     "entry": "nabhamuggato",
     "definition": [
-      "nabha + muggato"
+      "nabhamuggata: adj. high in the sky; lit. gone up to the sky [nabhaṁ + uggata]"
     ]
   },
   {
     "entry": "nabhamuggatoti",
     "definition": [
-      "nabha + muggato + iti"
+      "nabhamuggato + iti",
+      "nabhamuggata: adj. high in the sky; lit. gone up to the sky [nabhaṁ + uggata]"
     ]
   },
   {
@@ -451037,6 +451478,12 @@
     ]
   },
   {
+    "entry": "nasevitabbādisutta",
+    "definition": [
+      "nasevitabbādisuttāni: nt. Aṅguttara Nikāya 10.199-210 (AN10.199)"
+    ]
+  },
+  {
     "entry": "nasi",
     "definition": [
       "natthi 1: pr. <b>is not; it is not; there is not; there is no; there is nothing</b> [na + √as + ti]",
@@ -454706,7 +455153,7 @@
   {
     "entry": "nekabhummaṁ",
     "definition": [
-      "neka + bhummaṁ"
+      "nekabhumma: adj. having many floors; with many stories [neka + bhumma]"
     ]
   },
   {
@@ -461918,6 +462365,12 @@
       "nidassana 2: nt. <b>appearing; manifesting</b> [ni + √dis + a + ana]",
       "nidassana 3: nt. specific example [ni + √dis]",
       "nidassana 4: nt. <b>view; teaching; observation</b>; lit. looking down [ni + √dis + a + ana]"
+    ]
+  },
+  {
+    "entry": "nidassayi",
+    "definition": [
+      "nidassayi: aor. showed; exhibited; displayed [ni + √dis + *aya + i]"
     ]
   },
   {
@@ -477418,6 +477871,12 @@
     ]
   },
   {
+    "entry": "nivātajā",
+    "definition": [
+      "nivātaja: adj. protected from the wind; growing in a sheltered place [nivāta + ja]"
+    ]
+  },
+  {
     "entry": "nivātakaṁ",
     "definition": [
       "nivātaka: nt. sheltered place, opportunity for hiding [ni + √vā]"
@@ -479446,6 +479905,12 @@
     ]
   },
   {
+    "entry": "nuppajjamānā",
+    "definition": [
+      "nuppajjamāna: prp. <b>not arising; not appearing; not coming into being</b>; lit. not going up [na + ud + √pad + ya + māna]"
+    ]
+  },
+  {
     "entry": "nuppajjanti",
     "definition": [
       "nuppajjati: pr. <b>does not arise; does not appear</b>; lit. does not go up [na + ud + √pad + ya + ti]"
@@ -481063,19 +481528,19 @@
   {
     "entry": "nāgadānassidaṁ",
     "definition": [
-      "nāga + dānassa + idaṁ"
+      "nāgadānassa + idaṁ"
     ]
   },
   {
     "entry": "nāgadānaṁ",
     "definition": [
-      "nāga + dānaṁ"
+      "nāgadāna: nt. gift of an elephant; elephant offering [nāga + dāna]"
     ]
   },
   {
     "entry": "nāgadānena",
     "definition": [
-      "nāga + dānena"
+      "nāgadāna: nt. gift of an elephant; elephant offering [nāga + dāna]"
     ]
   },
   {
@@ -491220,7 +491685,8 @@
   {
     "entry": "nīḷanti",
     "definition": [
-      "nīḷaṁ + iti"
+      "nīḷaṁ + iti",
+      "nīḷa: nt. <b>nest; settling place; resting place</b>"
     ]
   },
   {
@@ -495537,6 +496003,12 @@
     ]
   },
   {
+    "entry": "omukkaguṇaṅguṇūpāhanānujānana",
+    "definition": [
+      "omukkaguṇaṅguṇūpāhanānujānanā: fem. permitting second-hand sandals with multi-layered soles [omukka + guṇaṅguṇa + upāhanā + anujānanā]"
+    ]
+  },
+  {
     "entry": "omukkassa",
     "definition": [
       "omukka 1: pp. <b>loosened; unfastened</b>; lit. released down [ava + √muc + ta]",
@@ -497867,6 +498339,12 @@
       "osāraṇa: nt. <b>(of a suspended monk) reinstatement; readmission (into the community)</b>; lit. causing to flow down [ava + √sar + *e + aṇa]",
       "osāraṇā 1: fem. <b>(of a suspended monk) reinstatement; readmission (into the community)</b>; lit. causing to flow down [ava + √sar + *e + anā]",
       "osāraṇā 2: fem. crowding; lit. causing to flow down [ava + √sar]"
+    ]
+  },
+  {
+    "entry": "osāraṇānujānana",
+    "definition": [
+      "osāraṇānujānanā: fem. permitting readmission; allowing reinstatement [osāraṇa + anujānanā]"
     ]
   },
   {
@@ -502742,7 +503220,7 @@
   {
     "entry": "pabhinnamātaṅgā",
     "definition": [
-      "pabhinna + mātaṅgā"
+      "pabhinnamātaṅga: masc. elephant in rut; lit. burst open going at will [pabhinna + mātaṅga]"
     ]
   },
   {
@@ -505371,7 +505849,7 @@
   {
     "entry": "paccekabuddhaapadāna",
     "definition": [
-      "paccekabuddha + apadāna"
+      "pacceka + buddhaapadāna"
     ]
   },
   {
@@ -509375,13 +509853,13 @@
   {
     "entry": "padassasi",
     "definition": [
-      "padi + assasi"
+      "padassati: fut. will give [pa + √dā + a + ssa + ti]"
     ]
   },
   {
     "entry": "padassati",
     "definition": [
-      "padi + assati"
+      "padassati: fut. will give [pa + √dā + a + ssa + ti]"
     ]
   },
   {
@@ -509405,7 +509883,7 @@
   {
     "entry": "padassāmi",
     "definition": [
-      "padi + assāmi"
+      "padassati: fut. will give [pa + √dā + a + ssa + ti]"
     ]
   },
   {
@@ -514682,13 +515160,13 @@
   {
     "entry": "pahūtamalyaṁ",
     "definition": [
-      "pahū + taṁ + alyaṁ"
+      "pahūta + malyaṁ"
     ]
   },
   {
     "entry": "pahūtamalyā",
     "definition": [
-      "pahū + taṁ + alyā"
+      "pahūta + malyā"
     ]
   },
   {
@@ -518069,6 +518547,12 @@
     "entry": "pakkhappaṭicchannāya",
     "definition": [
       "pakkhappaṭicchanna: adj. concealed for half a month; hidden for a fortnight [pakkha + paṭicchanna]"
+    ]
+  },
+  {
+    "entry": "pakkhapārivāsikamūlāyapaṭikassana",
+    "definition": [
+      "pakkhapārivāsikamūlāyapaṭikassanā: fem. one on probation for a fortnight being sent back to the beginning of a legal action [pakkhapārivāsika + mūlāyapaṭikassanā]"
     ]
   },
   {
@@ -528630,7 +529114,8 @@
   {
     "entry": "paraṅkatanti",
     "definition": [
-      "paraṅkataṁ + iti"
+      "paraṅkataṁ + iti",
+      "paraṅkata: adj. <b>done by another; caused externally</b> [paraṁ + kata]"
     ]
   },
   {
@@ -528648,6 +529133,12 @@
   },
   {
     "entry": "paraṅkato",
+    "definition": [
+      "paraṅkata: adj. <b>done by another; caused externally</b> [paraṁ + kata]"
+    ]
+  },
+  {
+    "entry": "paraṅkatā",
     "definition": [
       "paraṅkata: adj. <b>done by another; caused externally</b> [paraṁ + kata]"
     ]
@@ -538004,6 +538495,12 @@
     "definition": [
       "parisasobhana + iti",
       "parisasobhana: adj. <b>who purifies a group; who makes an assembly shine</b> [parisā + sobhana]"
+    ]
+  },
+  {
+    "entry": "parisasobhaṇavaggo",
+    "definition": [
+      "parisasobhaṇavagga: masc. <b>Vagga 22 of Catukkanipāta (AN4.211-220)</b>"
     ]
   },
   {
@@ -547492,6 +547989,13 @@
     "entry": "passasatī",
     "definition": [
       "passasanta: prp. <b>exhaling; breathing out</b>; lit. breathing forward [pa + √sas + a + nta]"
+    ]
+  },
+  {
+    "entry": "passasaṁ",
+    "definition": [
+      "passasanta: prp. <b>exhaling; breathing out</b>; lit. breathing forward [pa + √sas + a + nta]",
+      "passasi 2.1: aor. breathed out; lit. breathed forward [pa + √sas]"
     ]
   },
   {
@@ -559430,6 +559934,12 @@
     ]
   },
   {
+    "entry": "pavīsati",
+    "definition": [
+      "pavīsati: pr. enters; goes (into); lit. enters forward [pa + √vis + a + ti]"
+    ]
+  },
+  {
     "entry": "payaso",
     "definition": [
       "payas 1: masc. <b>milk</b>; lit. drink [√pā + as]",
@@ -560588,6 +561098,12 @@
     ]
   },
   {
+    "entry": "pañcagorasādianujānana",
+    "definition": [
+      "pañcagorasādianujānanā: fem. permitting the five dairy products, etc. [pañcagorasa + ādi + anujānanā]"
+    ]
+  },
+  {
     "entry": "pañcahatthiyattheraapadāna",
     "definition": [
       "pañcahi + atthiya + theraapadāna"
@@ -561402,7 +561918,7 @@
   {
     "entry": "pañcapaññāsake",
     "definition": [
-      "pañcapaññāsa + ke"
+      "pañcapaññāsaka: ordin. fifty-fifth [pañca + paññāsaka]"
     ]
   },
   {
@@ -562689,7 +563205,7 @@
   {
     "entry": "pañcaṅgulissidaṁ",
     "definition": [
-      "pañcaṅga + ula + issi + idaṁ"
+      "pañca + aṅgulissa + idaṁ"
     ]
   },
   {
@@ -569442,6 +569958,12 @@
     ]
   },
   {
+    "entry": "paṇḍupāvurā",
+    "definition": [
+      "paṇḍupāvura: masc. pale coloured cloak [paṇḍu + pāvura]"
+    ]
+  },
+  {
     "entry": "paṇḍurogābādho",
     "definition": [
       "paṇḍurogābādha: masc. jaundice [paṇḍuroga + ābādha]"
@@ -571059,6 +571581,12 @@
     ]
   },
   {
+    "entry": "paṭhamamāravaggo",
+    "definition": [
+      "paṭhamamāravagga: masc. <b>Vagga 1 of the Rādhasaṁyuttaṁ (SN23.1-10)</b>; lit. first section on death [paṭhama + māra + vagga]"
+    ]
+  },
+  {
     "entry": "paṭhamanatumhākasutta",
     "definition": [
       "paṭhamanatumhākasutta 1: nt. <b>Saṁyutta Nikāya 35.101 (SN35.101)</b>; lit. first discourse on not yours [paṭhama + na + tumhākaṁ + sutta]",
@@ -571412,7 +571940,7 @@
   {
     "entry": "paṭhamapīṭhavimānaṁ",
     "definition": [
-      "paṭhama + pīṭha + vimānaṁ"
+      "paṭhamapīṭhavimāna: nt. first story about the chair mansion [paṭhama + pīṭha + vimāna]"
     ]
   },
   {
@@ -572497,7 +573025,8 @@
   {
     "entry": "paṭibandhacittoti",
     "definition": [
-      "paṭibandhacitto + iti"
+      "paṭibandhacitto + iti",
+      "paṭibandhacitta: adj. <b>emotionally bound (to); emotionally tied up (with); enamoured (with)</b>; lit. bound mind [paṭibandha + citta]"
     ]
   },
   {
@@ -574815,6 +575344,12 @@
     "definition": [
       "paṭiggahita 1: pp. <b>received; accepted; obtained; taken</b>; lit. taken back [pati + √gah + ita]",
       "paṭiggahita 2: pp. <b>received; learned</b>; lit. taken back [pati + √gah + ita]"
+    ]
+  },
+  {
+    "entry": "paṭiggahitādianujānana",
+    "definition": [
+      "paṭiggahitādianujānanā: fem. permitting what has been received, etc. [paṭiggahita + ādi + anujānanā]"
     ]
   },
   {
@@ -586017,42 +586552,42 @@
   {
     "entry": "pesalaṁ",
     "definition": [
-      "pesala 1: adj. <b>well-behaved; good; honest</b>",
+      "pesala 1: adj. <b>well-behaved; virtuous; ethical</b>",
       "pesala 2: adj. <b>good quality; fine; excellent</b>"
     ]
   },
   {
     "entry": "pesale",
     "definition": [
-      "pesala 1: adj. <b>well-behaved; good; honest</b>",
+      "pesala 1: adj. <b>well-behaved; virtuous; ethical</b>",
       "pesala 2: adj. <b>good quality; fine; excellent</b>"
     ]
   },
   {
     "entry": "pesalehi",
     "definition": [
-      "pesala 1: adj. <b>well-behaved; good; honest</b>",
+      "pesala 1: adj. <b>well-behaved; virtuous; ethical</b>",
       "pesala 2: adj. <b>good quality; fine; excellent</b>"
     ]
   },
   {
     "entry": "pesalena",
     "definition": [
-      "pesala 1: adj. <b>well-behaved; good; honest</b>",
+      "pesala 1: adj. <b>well-behaved; virtuous; ethical</b>",
       "pesala 2: adj. <b>good quality; fine; excellent</b>"
     ]
   },
   {
     "entry": "pesalo",
     "definition": [
-      "pesala 1: adj. <b>well-behaved; good; honest</b>",
+      "pesala 1: adj. <b>well-behaved; virtuous; ethical</b>",
       "pesala 2: adj. <b>good quality; fine; excellent</b>"
     ]
   },
   {
     "entry": "pesalā",
     "definition": [
-      "pesala 1: adj. <b>well-behaved; good; honest</b>",
+      "pesala 1: adj. <b>well-behaved; virtuous; ethical</b>",
       "pesala 2: adj. <b>good quality; fine; excellent</b>"
     ]
   },
@@ -586060,7 +586595,7 @@
     "entry": "pesalānañca",
     "definition": [
       "pesalānaṁ + ca",
-      "pesala 1: adj. <b>well-behaved; good; honest</b>",
+      "pesala 1: adj. <b>well-behaved; virtuous; ethical</b>",
       "pesala 2: adj. <b>good quality; fine; excellent</b>"
     ]
   },
@@ -586073,7 +586608,7 @@
   {
     "entry": "pesalānaṁ",
     "definition": [
-      "pesala 1: adj. <b>well-behaved; good; honest</b>",
+      "pesala 1: adj. <b>well-behaved; virtuous; ethical</b>",
       "pesala 2: adj. <b>good quality; fine; excellent</b>"
     ]
   },
@@ -586093,7 +586628,7 @@
     "entry": "pesalāti",
     "definition": [
       "pesa + lāti",
-      "pesala 1: adj. <b>well-behaved; good; honest</b>",
+      "pesala 1: adj. <b>well-behaved; virtuous; ethical</b>",
       "pesala 2: adj. <b>good quality; fine; excellent</b>"
     ]
   },
@@ -591400,7 +591935,8 @@
   {
     "entry": "phussati",
     "definition": [
-      "phussati: pr. <b>encounters; experiences; undergoes</b>; lit. is touched [√phus + ya + ti]"
+      "phussati: pr. <b>encounters; experiences; undergoes</b>; lit. is touched [√phus + ya + ti]",
+      "phussatī: fem. name of the Buddha's mother in a former life [phussa + tī]"
     ]
   },
   {
@@ -591410,9 +591946,21 @@
     ]
   },
   {
+    "entry": "phussatiyā",
+    "definition": [
+      "phussatī: fem. name of the Buddha's mother in a former life [phussa + tī]"
+    ]
+  },
+  {
     "entry": "phussattheragāthā",
     "definition": [
       "phussattheragāthā: fem. Theragāthā 258, chapter 17.1, verses 949-980 (TH258)"
+    ]
+  },
+  {
+    "entry": "phussatī",
+    "definition": [
+      "phussatī: fem. name of the Buddha's mother in a former life [phussa + tī]"
     ]
   },
   {
@@ -592497,13 +593045,15 @@
   {
     "entry": "pihayanto",
     "definition": [
-      "pihayanta: prp. <b>envying; being jealous (of); coveting</b> [√pih + *aya + nta]"
+      "pihayanta 1: prp. <b>envying; being jealous (of); coveting</b> [√pih + *aya + nta]",
+      "pihayanta 2: prp. <b>desiring; wanting; craving</b> [√pih + *aya + nta]"
     ]
   },
   {
     "entry": "pihayantā",
     "definition": [
-      "pihayanta: prp. <b>envying; being jealous (of); coveting</b> [√pih + *aya + nta]"
+      "pihayanta 1: prp. <b>envying; being jealous (of); coveting</b> [√pih + *aya + nta]",
+      "pihayanta 2: prp. <b>desiring; wanting; craving</b> [√pih + *aya + nta]"
     ]
   },
   {
@@ -592513,7 +593063,8 @@
       "pihayati 1: pr. <b>envies; is jealous (of); covets</b> [√pih + *aya + ti]",
       "pihayati 2: pr. desires, longs for, endeavours [√pih]",
       "pihayati 3: pr. <b>admires (about)</b>; lit. envies [√pih + *aya + ti]",
-      "pihayanta: prp. <b>envying; being jealous (of); coveting</b> [√pih + *aya + nta]"
+      "pihayanta 1: prp. <b>envying; being jealous (of); coveting</b> [√pih + *aya + nta]",
+      "pihayanta 2: prp. <b>desiring; wanting; craving</b> [√pih + *aya + nta]"
     ]
   },
   {
@@ -592535,7 +593086,8 @@
   {
     "entry": "pihayaṁ",
     "definition": [
-      "pihayanta: prp. <b>envying; being jealous (of); coveting</b> [√pih + *aya + nta]",
+      "pihayanta 1: prp. <b>envying; being jealous (of); coveting</b> [√pih + *aya + nta]",
+      "pihayanta 2: prp. <b>desiring; wanting; craving</b> [√pih + *aya + nta]",
       "pihayi: aor. <b>envied; was jealous of (something of something)</b> [√pih + *aya + i]"
     ]
   },
@@ -593284,7 +593836,10 @@
   {
     "entry": "pipāsāyayeva",
     "definition": [
-      "pipāsāya + eva"
+      "pipāsāya + eva",
+      "pipāsa 1: adj. <b>thirsty; with thirst</b>; lit. related to thirst [√pā + sa + ā + a]",
+      "pipāsa 2: masc. <b>drunkard; alcoholic</b>; lit. desiring to drink [√pā + sa + ā + a]",
+      "pipāsā: fem. <b>thirst (for)</b> [√pā + sa + ā]"
     ]
   },
   {
@@ -596959,7 +597514,8 @@
   {
     "entry": "piṭṭhisandhovikampi",
     "definition": [
-      "piṭṭhisandhovikaṁ + api"
+      "piṭṭhisandhovikaṁ + api",
+      "piṭṭhisandhovikā: fem. <b>back washing game</b> [piṭṭhi + sandhovikā]"
     ]
   },
   {
@@ -598024,6 +598580,12 @@
     ]
   },
   {
+    "entry": "posālā",
+    "definition": [
+      "posāla: masc. <b>name of a Brahman ascetic</b>"
+    ]
+  },
+  {
     "entry": "posālāti",
     "definition": [
       "posāla + iti",
@@ -598702,7 +599264,7 @@
   {
     "entry": "pubbakammapilotikabuddhaapadāna",
     "definition": [
-      "pubbakamma + pilotika + buddha + apadāna"
+      "pubbakamma + pilotika + buddhaapadāna"
     ]
   },
   {
@@ -598818,6 +599380,12 @@
     "entry": "pubbakaraṇaṁ",
     "definition": [
       "pubbakaraṇa: nt. <b>preliminary chore; preliminary work</b> [pubba + karaṇa]"
+    ]
+  },
+  {
+    "entry": "pubbakaraṇānujānana",
+    "definition": [
+      "pubbakaraṇānujānanā: fem. permitting to do the preliminary chores [pubbakaraṇa + anujānanā]"
     ]
   },
   {
@@ -603008,7 +603576,7 @@
   {
     "entry": "pupphamalyavikiṇṇaṁ",
     "definition": [
-      "puppha + male + avikiṇṇaṁ"
+      "puppha + malya + vikiṇṇaṁ"
     ]
   },
   {
@@ -612469,6 +613037,12 @@
     ]
   },
   {
+    "entry": "pākārādianujānana",
+    "definition": [
+      "pākārādianujānanā: fem. permitting encircling walls [pākāra + ādi + anujānanā]"
+    ]
+  },
+  {
     "entry": "pālanā",
     "definition": [
       "pālana: nt. protection, preservation, government [√pāl]",
@@ -615410,7 +615984,7 @@
   {
     "entry": "pāpotiduṭṭhavāco",
     "definition": [
-      "pāpo + iti + aduṭṭha + vāco"
+      "pāpo + iti + duṭṭhavāco"
     ]
   },
   {
@@ -618816,6 +619390,12 @@
     "entry": "pātimokkhuddesānaṁ",
     "definition": [
       "pātimokkhuddesa: masc. <b>recitation of the Pātimokkha; chanting of the monastic precepts</b> [pātimokkha + uddesa]"
+    ]
+  },
+  {
+    "entry": "pātimokkhuddesānujānana",
+    "definition": [
+      "pātimokkhuddesānujānanā: fem. permitting to recite the Pātimokkha [pātimokkha + uddesa + anujānana]"
     ]
   },
   {
@@ -624479,6 +625059,12 @@
     "entry": "pūrayissati",
     "definition": [
       "pūrayati: pr. <b>fulfills; completes</b>; lit. caused to fill [√pūr + *aya + ti]"
+    ]
+  },
+  {
+    "entry": "pūrayituṁ",
+    "definition": [
+      "pūrayituṁ: inf. to fill; to fulfil; to complete; lit. to cause to fill [√pūr + *aya + tuṁ]"
     ]
   },
   {
@@ -632367,7 +632953,7 @@
   {
     "entry": "revatīvimānaṁ",
     "definition": [
-      "revatī + vimānaṁ"
+      "revatīvimāna: nt. story of Revatī's mansion [revatī + vimāna]"
     ]
   },
   {
@@ -640764,7 +641350,7 @@
   {
     "entry": "rūpiyabhūmiyaṁ",
     "definition": [
-      "rūpiya + bhūmiyaṁ"
+      "rūpiyabhūmiya: adj. with a silver floor [rūpiya + bhūmi + ya]"
     ]
   },
   {
@@ -646093,13 +646679,13 @@
   {
     "entry": "sabbaññubhāvapañha",
     "definition": [
-      "sabbaññu + bhāva + pañha"
+      "sabbaññubhāva + pañha"
     ]
   },
   {
     "entry": "sabbaññubhāvaṁ",
     "definition": [
-      "sabbaññu + bhāvaṁ"
+      "sabbaññubhāva: masc. state of omniscience; position of complete understanding; lit. all knowing state [sabbaññū + bhāva]"
     ]
   },
   {
@@ -647864,7 +648450,8 @@
   {
     "entry": "sabhiyaṁyeva",
     "definition": [
-      "sabhiyaṁ + eva"
+      "sabhiyaṁ + eva",
+      "sabhiya: masc. <b>name of an arahant monk</b>; lit. belonging to good society [sabhā + iya]"
     ]
   },
   {
@@ -666530,6 +667117,12 @@
     ]
   },
   {
+    "entry": "samavaṭṭakhandho",
+    "definition": [
+      "samavaṭṭakhandha: adj. <b>with a well-rounded shoulders; (comm) with even neck and shoulders; twentieth of the thirty-two marks of a great man</b> [sama + vaṭṭa + khandha]"
+    ]
+  },
+  {
     "entry": "samavaṭṭakkhandho",
     "definition": [
       "samavaṭṭakkhandha: adj. <b>with a well-rounded shoulders; (comm) with even neck and shoulders; twentieth of the thirty-two marks of a great man</b> [sama + vaṭṭa + khandha]"
@@ -669553,7 +670146,7 @@
   {
     "entry": "sambodhimukhena",
     "definition": [
-      "sambodhi + mukhena"
+      "sambodhimukha: adj. headed towards full awakening [sambodhi + mukha]"
     ]
   },
   {
@@ -670978,6 +671571,12 @@
   },
   {
     "entry": "sammadaññāvimuttā",
+    "definition": [
+      "sammadaññāvimutta: adj. <b>who is liberated by perfect understanding; who is freed through complete comprehension; epithet of an arahant</b> [sammadaññā + vimutta]"
+    ]
+  },
+  {
+    "entry": "sammadaññāvimuttānaṁ",
     "definition": [
       "sammadaññāvimutta: adj. <b>who is liberated by perfect understanding; who is freed through complete comprehension; epithet of an arahant</b> [sammadaññā + vimutta]"
     ]
@@ -673665,7 +674264,8 @@
   {
     "entry": "sammāsambodhiṁyeva",
     "definition": [
-      "sammāsambodhiṁ + eva"
+      "sammāsambodhiṁ + eva",
+      "sammāsambodhi: fem. <b>perfect awakening; full enlightenment</b> [sammā + sambodhi]"
     ]
   },
   {
@@ -674973,6 +675573,12 @@
     "definition": [
       "samohassa + iti",
       "samoha: adj. <b>deluded; confused; befuddled</b>; lit. with confusion [sa + √muh + *a]"
+    ]
+  },
+  {
+    "entry": "samohatesu",
+    "definition": [
+      "samohata: pp. <b>uprooted; eradicated; exterminated; destroyed</b>; lit. killed up together [saṁ + ud + √han + ta]"
     ]
   },
   {
@@ -677232,6 +677838,12 @@
     "entry": "sampatvā",
     "definition": [
       "sampatvā: abs. <b>having attained; having achieved</b>; lit. having reached; having arrived [saṁ + pa + √ap + tvā]"
+    ]
+  },
+  {
+    "entry": "sampatāmi",
+    "definition": [
+      "sampatati: pr. <b>flees; flies</b>; lit. falls together [saṁ + √pat + a + ti]"
     ]
   },
   {
@@ -686599,6 +687211,12 @@
     ]
   },
   {
+    "entry": "sandhūmāyanti",
+    "definition": [
+      "sandhūmāyati: pr. <b>smokes; fumes; emits smoke</b> [saṁ + √dhū + āya + ti]"
+    ]
+  },
+  {
     "entry": "sandhūpentīti",
     "definition": [
       "sandhūpenti + iti",
@@ -687028,7 +687646,7 @@
   {
     "entry": "sanigamaṁ",
     "definition": [
-      "sa + nigamaṁ"
+      "sanigama: adj. including the towns; together with the market towns; lit. with going down [sa + ni + √gam + a]"
     ]
   },
   {
@@ -699949,6 +700567,12 @@
     ]
   },
   {
+    "entry": "sattannaṁappahitepianujānana",
+    "definition": [
+      "sattannaṁappahitepianujānanā: fem. permitting seven to go even when unsent for [sattannaṁ + appahite + api + anujānanā]"
+    ]
+  },
+  {
     "entry": "sattantarā",
     "definition": [
       "satta + antarā",
@@ -705527,7 +706151,25 @@
     ]
   },
   {
+    "entry": "sayaṅkatena",
+    "definition": [
+      "sayaṅkata: adj. <b>self-made; self-constructed; self-created; done by oneself</b> [sayaṁ + kata]"
+    ]
+  },
+  {
     "entry": "sayaṅkato",
+    "definition": [
+      "sayaṅkata: adj. <b>self-made; self-constructed; self-created; done by oneself</b> [sayaṁ + kata]"
+    ]
+  },
+  {
+    "entry": "sayaṅkatā",
+    "definition": [
+      "sayaṅkata: adj. <b>self-made; self-constructed; self-created; done by oneself</b> [sayaṁ + kata]"
+    ]
+  },
+  {
+    "entry": "sayaṅkatāni",
     "definition": [
       "sayaṅkata: adj. <b>self-made; self-constructed; self-created; done by oneself</b> [sayaṁ + kata]"
     ]
@@ -709676,7 +710318,7 @@
   {
     "entry": "saṁsavako",
     "definition": [
-      "saṁsa + vako"
+      "saṁsavaka: masc. name of a hell; lit. flowing together [saṁ + √su + *aka]"
     ]
   },
   {
@@ -716295,7 +716937,7 @@
   {
     "entry": "saṅgāmavijayuttamaṁ",
     "definition": [
-      "saṅgāmavijaya + uttamaṁ"
+      "saṅgāmavijayuttama: adj. supremely victorious in war; ultimately triumphant in battle [saṅgāmavijaya + uttama]"
     ]
   },
   {
@@ -717442,13 +718084,13 @@
   {
     "entry": "saṅkhacariya",
     "definition": [
-      "saṅkha + cariya"
+      "saṅkhacariyā: fem. conduct of Saṅkha; lit. conduct of conch shell [saṅkha + cariyā]"
     ]
   },
   {
     "entry": "saṅkhacariyaṁ",
     "definition": [
-      "saṅkha + cariyaṁ"
+      "saṅkhacariyā: fem. conduct of Saṅkha; lit. conduct of conch shell [saṅkha + cariyā]"
     ]
   },
   {
@@ -717727,7 +718369,7 @@
   {
     "entry": "saṅkhasavhayo",
     "definition": [
-      "saṅkha + savhayo"
+      "saṅkhasavhaya: adj. known as Saṅkha; lit. called conch [saṅkha + savhaya]"
     ]
   },
   {
@@ -719744,7 +720386,8 @@
   {
     "entry": "saṅkilesāti",
     "definition": [
-      "saṅkilesa + iti"
+      "saṅkilesa + iti",
+      "saṅkilesa: masc. <b>defilement; impurity; corruption (of)</b> [saṁ + √kilis + *a]"
     ]
   },
   {
@@ -719894,6 +720537,13 @@
   },
   {
     "entry": "saṅkiyanti",
+    "definition": [
+      "saṅkiyati 1.1: pr. <b>is doubted; is suspected; is open to suspicion</b> [√saṅk + iya + ti]",
+      "saṅkiyati 2.1: pr. <b>is mixed</b>; lit. is sprinkled together [saṁ + √kir + iya + ti]"
+    ]
+  },
+  {
+    "entry": "saṅkiyate",
     "definition": [
       "saṅkiyati 1.1: pr. <b>is doubted; is suspected; is open to suspicion</b> [√saṅk + iya + ti]",
       "saṅkiyati 2.1: pr. <b>is mixed</b>; lit. is sprinkled together [saṁ + √kir + iya + ti]"
@@ -723025,6 +723675,12 @@
     ]
   },
   {
+    "entry": "senāsanasikkhāpadaṁ",
+    "definition": [
+      "senāsanasikkhāpada: nt. <b>rule about furniture</b> [senāsana + sikkhāpada]"
+    ]
+  },
+  {
     "entry": "senāsanasmiṁ",
     "definition": [
       "senāsana 1: nt. <b>housing; living place; lodging; accommodation</b>; lit. bed and chair [sena + āsana]",
@@ -723854,6 +724510,12 @@
     "definition": [
       "setavaṇṇa 1: masc. <b>whitewash</b>; lit. white colour [seta + vaṇṇa]",
       "setavaṇṇa 2: adj. <b>white in colour</b> [seta + vaṇṇa]"
+    ]
+  },
+  {
+    "entry": "setavaṇṇādianujānana",
+    "definition": [
+      "setavaṇṇādianujānanā: fem. permitting the colour white, etc. [setavaṇṇa + ādi + anujānanaṁ]"
     ]
   },
   {
@@ -725089,7 +725751,8 @@
   {
     "entry": "seṭṭhabhāvaṁyeva",
     "definition": [
-      "seṭṭhabhāvaṁ + eva"
+      "seṭṭhabhāvaṁ + eva",
+      "seṭṭhabhāva: masc. supremacy"
     ]
   },
   {
@@ -726043,7 +726706,8 @@
   {
     "entry": "sikharaṇīpi",
     "definition": [
-      "sikharaṇī + api"
+      "sikharaṇī + api",
+      "sikharaṇī: fem. <b>woman having genital prolapse; woman with extruding genitalia</b>; lit. crested; pointed [sikhā + ara + ī]"
     ]
   },
   {
@@ -731105,7 +731769,11 @@
   {
     "entry": "sobhanaṁyeva",
     "definition": [
-      "sobhanaṁ + eva"
+      "sobhanaṁ + eva",
+      "sobhana 1: adj. <b>adorning; beautifying; making resplendent</b>; lit. making shine [√subh + *e + ana]",
+      "sobhana 2: adj. <b>shining; beautiful; radiant</b>; lit. making shine [√subh + *a + ana]",
+      "sobhana 3: masc. <b>name of a monastery</b>; lit. making shine [√subh + *a + ana]",
+      "sobhanā: fem. <b>beautiful woman; attractive female</b>; lit. making shine [√subh + *e + anā]"
     ]
   },
   {
@@ -735429,7 +736097,7 @@
   {
     "entry": "sovaṇṇarūpā",
     "definition": [
-      "sovaṇṇa + rūpā"
+      "sovaṇṇarūpa: adj. formed from gold [sovaṇṇa + rūpa]"
     ]
   },
   {
@@ -739697,19 +740365,19 @@
   {
     "entry": "suddhamānasaṁ",
     "definition": [
-      "suddha + mānasaṁ"
+      "suddhamānasa: adj. with a pure mind; purified in heart [suddha + mānasa]"
     ]
   },
   {
     "entry": "suddhamānaso",
     "definition": [
-      "suddha + mānaso"
+      "suddhamānasa: adj. with a pure mind; purified in heart [suddha + mānasa]"
     ]
   },
   {
     "entry": "suddhamānasā",
     "definition": [
-      "suddha + mānasā"
+      "suddhamānasa: adj. with a pure mind; purified in heart [suddha + mānasa]"
     ]
   },
   {
@@ -747295,7 +747963,7 @@
   {
     "entry": "sumedhanāmassa",
     "definition": [
-      "sumedha + nāmassa"
+      "sumedhanāma: adj. named Sumedha; called Sumedha; lit. named good mind [sumedha + nāma]"
     ]
   },
   {
@@ -754176,7 +754844,7 @@
   {
     "entry": "sutikkhapaññā",
     "definition": [
-      "su + tikkhapaññā"
+      "sutikkhapañña: adj. of very sharp understanding; with piercing wisdom [su + tikkha + pañña]"
     ]
   },
   {
@@ -755440,13 +756108,13 @@
   {
     "entry": "suvatthavasano",
     "definition": [
-      "su + vattha + vasano"
+      "suvattha + vasano"
     ]
   },
   {
     "entry": "suvatthe",
     "definition": [
-      "su + vatthe"
+      "suvattha: adj. well-dressed; beautifully clothed [su + √vas + ta]"
     ]
   },
   {
@@ -755471,13 +756139,13 @@
   {
     "entry": "suvattho",
     "definition": [
-      "su + vattho"
+      "suvattha: adj. well-dressed; beautifully clothed [su + √vas + ta]"
     ]
   },
   {
     "entry": "suvatthā",
     "definition": [
-      "su + vatthā"
+      "suvattha: adj. well-dressed; beautifully clothed [su + √vas + ta]"
     ]
   },
   {
@@ -776676,7 +777344,7 @@
   {
     "entry": "tadānugo",
     "definition": [
-      "tada + anugo"
+      "tadānuga: masc. follower; lit. who follows him [tad + anuga]"
     ]
   },
   {
@@ -786994,6 +787662,12 @@
     ]
   },
   {
+    "entry": "taṅkhantikā",
+    "definition": [
+      "taṅkhantika: adj. <b>with that belief; accepting that</b> [taṁ + khantika]"
+    ]
+  },
+  {
     "entry": "taṅkhaṇaññeva",
     "definition": [
       "taṅkhaṇaṁ + eva",
@@ -790262,7 +790936,12 @@
   {
     "entry": "tenayeva",
     "definition": [
-      "tena + eva"
+      "tena + eva",
+      "ta 1.1: pron. <b>that</b>",
+      "ta 2.1: letter. <b>(gram) letter t; 24th letter of the alphabet; dental sibilant</b>",
+      "tena 1: pron. <b>with him; by him; with that; by that</b> [ta + ena]",
+      "tena 2: ind. <b>thereby; because of that; on that account</b>; lit. by that; with that [ta + ena]",
+      "tena 3: ind. <b>there</b> [ta + ena]"
     ]
   },
   {
@@ -793378,6 +794057,12 @@
     ]
   },
   {
+    "entry": "thinamiddhapariyuṭṭhitassa",
+    "definition": [
+      "thinamiddhapariyuṭṭhita: adj. <b>obsessed by dullness and drowsiness; consumed by sloth and torpor</b> [thina + middha + pariyuṭṭhita]"
+    ]
+  },
+  {
     "entry": "thinamiddhapariyuṭṭhitena",
     "definition": [
       "thinamiddhapariyuṭṭhita: adj. <b>obsessed by dullness and drowsiness; consumed by sloth and torpor</b> [thina + middha + pariyuṭṭhita]"
@@ -795513,13 +796198,13 @@
   {
     "entry": "tidhāpabhinnamātaṅgaṁ",
     "definition": [
-      "tidhā + pabhinna + mātaṅgaṁ"
+      "tidhā + pabhinnamātaṅgaṁ"
     ]
   },
   {
     "entry": "tidhāpabhinnamātaṅgā",
     "definition": [
-      "tidhā + pabhinna + mātaṅgā"
+      "tidhā + pabhinnamātaṅgā"
     ]
   },
   {
@@ -800040,7 +800725,7 @@
   {
     "entry": "tiṁsapāramisampuṇṇā",
     "definition": [
-      "tiṁsa + pārami + sampuṇṇā"
+      "tiṁsapāramisampuṇṇa: adj. fulfilled with thirty perfections; complete in thirty transcendental virtues [tiṁsa + pāramī + sampuṇṇa]"
     ]
   },
   {
@@ -804809,7 +805494,10 @@
   {
     "entry": "tādināyeva",
     "definition": [
-      "tādinā + eva"
+      "tādinā + eva",
+      "tādi: adj. <b>such; of such character; of such quality; like; kind of</b> [taṁ + disa + i]",
+      "tādī 1: adj. <b>such; of such character; of such quality; like; kind of</b> [taṁ + disa + ī]",
+      "tādī 2: adj. <b>the same; unmoved; unaffected</b>; lit. such; like that [taṁ + disa + ī]"
     ]
   },
   {
@@ -807722,6 +808410,12 @@
     ]
   },
   {
+    "entry": "tūlabibbohanāsu",
+    "definition": [
+      "tūlabibbohanā: fem. <b>cotton pillow</b> [tūla + bibbohanā]"
+    ]
+  },
+  {
     "entry": "tūlamiva",
     "definition": [
       "tūlaṁ + iva",
@@ -808084,6 +808778,31 @@
     "entry": "ubbarivaggo",
     "definition": [
       "ubbarivagga: masc. <b>Vagga 2 of the Petavatthu (PV13-25)</b> [ubbari + vagga]"
+    ]
+  },
+  {
+    "entry": "ubbariyāpihaṁ",
+    "definition": [
+      "ubbariyā + pihaṁ"
+    ]
+  },
+  {
+    "entry": "ubbariṁ",
+    "definition": [
+      "ubbarī: fem. name of a king Brahmadatta's wife"
+    ]
+  },
+  {
+    "entry": "ubbarī",
+    "definition": [
+      "ubbarī: fem. name of a king Brahmadatta's wife"
+    ]
+  },
+  {
+    "entry": "ubbarīti",
+    "definition": [
+      "ubbari + iti",
+      "ubbarī: fem. name of a king Brahmadatta's wife"
     ]
   },
   {
@@ -810371,7 +811090,7 @@
   {
     "entry": "ucchāgāraṁ",
     "definition": [
-      "ucchu + agāraṁ"
+      "ucchāgāra: nt. house made of sugar cane [ucchu + agāra]"
     ]
   },
   {
@@ -814172,6 +814891,12 @@
     ]
   },
   {
+    "entry": "uddhambhāgiyesu",
+    "definition": [
+      "uddhambhāgiya: adj. <b>higher; upper</b>; lit. connected to the upper part [uddhaṁ + bhāgiya]"
+    ]
+  },
+  {
     "entry": "uddhambhāgiyo",
     "definition": [
       "uddhambhāgiya: adj. <b>higher; upper</b>; lit. connected to the upper part [uddhaṁ + bhāgiya]"
@@ -814872,13 +815597,20 @@
   {
     "entry": "uddhaṅgāmininti",
     "definition": [
-      "uddhaṅgāminiṁ + iti"
+      "uddhaṅgāminiṁ + iti",
+      "uddhaṅgāmī: adj. going upwards; going upstream"
     ]
   },
   {
     "entry": "uddhaṅgāminiṁ",
     "definition": [
       "uddhaṅgāmī: adj. going upwards; going upstream"
+    ]
+  },
+  {
+    "entry": "uddhaṅkhitto",
+    "definition": [
+      "uddhaṅkhitta: adj. <b>thrown up; tossed upwards</b> [uddhaṁ + khitta]"
     ]
   },
   {
@@ -821094,7 +821826,8 @@
   {
     "entry": "ummattarūpova",
     "definition": [
-      "ummatta + rūpo + eva"
+      "ummattarūpo + eva",
+      "ummattarūpa: adj. looking like a madman; as if insane; appearing crazy; lit. mad form [ummatta + rūpa]"
     ]
   },
   {
@@ -821568,7 +822301,8 @@
   {
     "entry": "undūraṁyeva",
     "definition": [
-      "undūraṁ + eva"
+      "undūraṁ + eva",
+      "undūra: masc. <b>rat; mouse</b> [√ud + ṁa + ura]"
     ]
   },
   {
@@ -823773,6 +824507,12 @@
       "upagañchi 1: aor. <b>entered; went into</b>; lit. went near [upa + √gam + a + i]",
       "upagañchi 2: aor. <b>(of the rains retreat) entered; started; undertook</b>; lit. went near [upa + √gam + a + i]",
       "upagañchi 3: aor. went towards; veered towards; lit. went near [upa + √gam]"
+    ]
+  },
+  {
+    "entry": "upagañchu",
+    "definition": [
+      "upagañchu: aor. they approached; lit. they went near [upa + √gam + a + uṁ]"
     ]
   },
   {
@@ -828888,6 +829628,12 @@
     ]
   },
   {
+    "entry": "upasampādetabbachakkacuddasavāro",
+    "definition": [
+      "upasampādetabbachakkacuddasavāra: masc. section consisting of fourteen groups of six requirements for giving the full ordination [upasampādetabba + chakka + cuddasa + vāra]"
+    ]
+  },
+  {
     "entry": "upasampādetabbanti",
     "definition": [
       "upasampādetar + vanti",
@@ -828899,6 +829645,12 @@
     "entry": "upasampādetabbapañcaka",
     "definition": [
       "upasampādetabbapañcaka: nt. <b>the five (requirements) to be given higher ordination</b> [upasampādetabba + pañcaka]"
+    ]
+  },
+  {
+    "entry": "upasampādetabbapañcakasoḷasavāro",
+    "definition": [
+      "upasampādetabbapañcakasoḷasavāra: masc. section consisting of sixteen groups of five requirements for giving the full ordination [upasampādetabba + pañcaka + soḷasa + vāra]"
     ]
   },
   {
@@ -830125,6 +830877,12 @@
   },
   {
     "entry": "upasīvo",
+    "definition": [
+      "upasīva: masc. <b>name of a Brahman ascetic</b>; lit. son of sīva [upa + sīva]"
+    ]
+  },
+  {
+    "entry": "upasīvā",
     "definition": [
       "upasīva: masc. <b>name of a Brahman ascetic</b>; lit. son of sīva [upa + sīva]"
     ]
@@ -832628,6 +833386,12 @@
     ]
   },
   {
+    "entry": "upaṭṭhānasālāanujānana",
+    "definition": [
+      "upaṭṭhānasālāanujānanā: fem. permitting an assembly hall [upaṭṭhānasālā + anujānanā]"
+    ]
+  },
+  {
     "entry": "upaṭṭhānasālāya",
     "definition": [
       "upaṭṭhānasālā 1: fem. <b>assembly hall; meeting hall</b>; lit. attending hall [upaṭṭhāna + sālā]",
@@ -834391,6 +835155,12 @@
     "entry": "uposathappamukhaṁ",
     "definition": [
       "uposathappamukha: nt. hall for the uposatha ceremony (of the Saṅgha)"
+    ]
+  },
+  {
+    "entry": "uposathappamukhānujānana",
+    "definition": [
+      "uposathappamukhānujānanā: fem. permitting a forecourt for the observance day ceremony [uposathappamukha + anujānanā]"
     ]
   },
   {
@@ -841939,6 +842709,12 @@
       "uttara 2.11: masc. <b>name of an arahant monk</b>",
       "uttara 2.12: masc. <b>name of a young Brahman, disciple of Brahmāyu</b>; lit. higher [ud + tara]",
       "uttarena: ind. <b>to the north (of)</b>; lit. with the north [ud + tara + ena]"
+    ]
+  },
+  {
+    "entry": "uttarenamukhaṁ",
+    "definition": [
+      "uttarenamukha: adj. <b>facing north; going northwards</b> [uttarena + mukha]"
     ]
   },
   {
@@ -853168,6 +853944,12 @@
     ]
   },
   {
+    "entry": "vappitaṁ",
+    "definition": [
+      "vappita: pp. sown; scattered [√vap + ya + ita]"
+    ]
+  },
+  {
     "entry": "vappo",
     "definition": [
       "vappa 1: masc. <b>planting; sowing</b> [√vap + ya]",
@@ -856124,7 +856906,11 @@
   {
     "entry": "vassikaṁyeva",
     "definition": [
-      "vassikaṁ + eva"
+      "vassikaṁ + eva",
+      "vassika 1: adj. <b>related to the rainy season; for the monsoon</b> [√vass + a + ika]",
+      "vassika 2: adj. <b>x years old</b> [√vass + a + ika]",
+      "vassika 3: masc. <b>name of an arahant monk</b>; lit. related to the rainy season [√vass + a + ika]",
+      "vassikā: fem. <b>jasmine</b>; lit. growing in the rainy season [√vass + ikā]"
     ]
   },
   {
@@ -872480,6 +873266,12 @@
     ]
   },
   {
+    "entry": "vicittamalyavitatā",
+    "definition": [
+      "vicittamalyavitata: adj. spread with multi-coloured garlands; covered with colourful wreaths [vicitta + malya + vitata]"
+    ]
+  },
+  {
     "entry": "vicittapaṭibhānavā",
     "definition": [
       "vicitta + paṭibhānavā"
@@ -872524,7 +873316,7 @@
   {
     "entry": "vicittathambhaṁ",
     "definition": [
-      "vicitta + thambhaṁ"
+      "vicittathambha: masc. ornamented pillar [vicitta + thambha]"
     ]
   },
   {
@@ -874160,6 +874952,12 @@
     ]
   },
   {
+    "entry": "vigatakathaṅkathaṁ",
+    "definition": [
+      "vigatakathaṅkatha: adj. <b>without doubt; free from confusion</b>; lit. without asking how? [vigata + kathaṅkathā + a]"
+    ]
+  },
+  {
     "entry": "vigatakathaṅkatho",
     "definition": [
       "vigatakathaṅkatha: adj. <b>without doubt; free from confusion</b>; lit. without asking how? [vigata + kathaṅkathā + a]"
@@ -874420,6 +875218,12 @@
     "entry": "vigatataṇhā",
     "definition": [
       "vigatataṇha: adj. <b>without craving; free from desire (for)</b>; lit. without thirst [vigata + taṇhā + a]"
+    ]
+  },
+  {
+    "entry": "vigatathinamiddhataṁ",
+    "definition": [
+      "vigatathinamiddhatā: fem. <b>fact of being without dullness and drowsiness; fact of being free from sloth and torpor</b> [vigata + thina + middha + tā]"
     ]
   },
   {
@@ -881915,6 +882719,12 @@
     ]
   },
   {
+    "entry": "vimalasukhumacchaviṁ",
+    "definition": [
+      "vimalasukhumacchavi: nt. <b>unblemished soft skin</b> [vimala + sukhuma + chavi]"
+    ]
+  },
+  {
     "entry": "vimalataraṁyeva",
     "definition": [
       "vimala + taraṁ + eva"
@@ -883036,7 +883846,7 @@
   {
     "entry": "vimuttichattapattiyā",
     "definition": [
-      "vimutti + chatta + pattiyā"
+      "vimuttichattapatti: fem. attainment of the protection of liberation; lit. reaching the umbrella of release [vimutti + chatta + patti]"
     ]
   },
   {
@@ -883971,7 +884781,7 @@
   {
     "entry": "vimānamāruyha",
     "definition": [
-      "vimānaṁ + āruyha"
+      "vimānamāruyha: ger. ascending the mansion; climbing up to the palace [vimānaṁ + āruyha]"
     ]
   },
   {
@@ -893220,7 +894030,8 @@
       "visaya 1: masc. <b>realm; region; sphere; domain; environment</b> [vi + √sī + *a]",
       "visaya 2: masc. object, sensual pleasure [vi + √sī]",
       "visaya 3: masc. objective field [vi + √sī]",
-      "visaya 4: masc. <b>(gram) case; situation; subject</b> [vi + √sī + *a]"
+      "visaya 4: adj. <b>from the realm; living in the region</b> [vi + √sī + *a]",
+      "visaya 5: masc. <b>(gram) case; situation; subject</b> [vi + √sī + *a]"
     ]
   },
   {
@@ -893229,7 +894040,8 @@
       "visaya 1: masc. <b>realm; region; sphere; domain; environment</b> [vi + √sī + *a]",
       "visaya 2: masc. object, sensual pleasure [vi + √sī]",
       "visaya 3: masc. objective field [vi + √sī]",
-      "visaya 4: masc. <b>(gram) case; situation; subject</b> [vi + √sī + *a]"
+      "visaya 4: adj. <b>from the realm; living in the region</b> [vi + √sī + *a]",
+      "visaya 5: masc. <b>(gram) case; situation; subject</b> [vi + √sī + *a]"
     ]
   },
   {
@@ -893263,7 +894075,8 @@
       "visaya 1: masc. <b>realm; region; sphere; domain; environment</b> [vi + √sī + *a]",
       "visaya 2: masc. object, sensual pleasure [vi + √sī]",
       "visaya 3: masc. objective field [vi + √sī]",
-      "visaya 4: masc. <b>(gram) case; situation; subject</b> [vi + √sī + *a]"
+      "visaya 4: adj. <b>from the realm; living in the region</b> [vi + √sī + *a]",
+      "visaya 5: masc. <b>(gram) case; situation; subject</b> [vi + √sī + *a]"
     ]
   },
   {
@@ -893273,7 +894086,8 @@
       "visaya 1: masc. <b>realm; region; sphere; domain; environment</b> [vi + √sī + *a]",
       "visaya 2: masc. object, sensual pleasure [vi + √sī]",
       "visaya 3: masc. objective field [vi + √sī]",
-      "visaya 4: masc. <b>(gram) case; situation; subject</b> [vi + √sī + *a]"
+      "visaya 4: adj. <b>from the realm; living in the region</b> [vi + √sī + *a]",
+      "visaya 5: masc. <b>(gram) case; situation; subject</b> [vi + √sī + *a]"
     ]
   },
   {
@@ -893282,7 +894096,8 @@
       "visaya 1: masc. <b>realm; region; sphere; domain; environment</b> [vi + √sī + *a]",
       "visaya 2: masc. object, sensual pleasure [vi + √sī]",
       "visaya 3: masc. objective field [vi + √sī]",
-      "visaya 4: masc. <b>(gram) case; situation; subject</b> [vi + √sī + *a]"
+      "visaya 4: adj. <b>from the realm; living in the region</b> [vi + √sī + *a]",
+      "visaya 5: masc. <b>(gram) case; situation; subject</b> [vi + √sī + *a]"
     ]
   },
   {
@@ -904159,6 +904974,12 @@
   },
   {
     "entry": "vosagge",
+    "definition": [
+      "vosagga: masc. <b>complete relinquishment; release; letting go; giving up</b> [vi + ava + √sajj + a]"
+    ]
+  },
+  {
+    "entry": "vosaggesu",
     "definition": [
       "vosagga: masc. <b>complete relinquishment; release; letting go; giving up</b> [vi + ava + √sajj + a]"
     ]
@@ -922619,6 +923440,24 @@
     ]
   },
   {
+    "entry": "yaṅgatikā",
+    "definition": [
+      "yaṅgatika: adj. <b>of whichever future destination</b> [yaṁ + gatika]"
+    ]
+  },
+  {
+    "entry": "yaṅgatikāni",
+    "definition": [
+      "yaṅgatika: adj. <b>of whichever future destination</b> [yaṁ + gatika]"
+    ]
+  },
+  {
+    "entry": "yaṅkhantiko",
+    "definition": [
+      "yaṅkhantika: adj. <b>with whatever belief; accepting whatever</b> [yaṁ + khanti + ka]"
+    ]
+  },
+  {
     "entry": "yaṭṭhisammajjaniyo",
     "definition": [
       "yaṭṭhi + sammajjaniyo"
@@ -923218,6 +924057,12 @@
       "yāti 2: pr. <b>(of an army) marches against; pursues; routs</b> [√yā + a + ti]",
       "ye 1: pron. <b>whoever; whatever; whichever; those who</b> [ya + e]",
       "ye 2: pron. <b>whoever; whatever; whichever; those who (object)</b> [ya + e]"
+    ]
+  },
+  {
+    "entry": "yettha",
+    "definition": [
+      "ye + ettha"
     ]
   },
   {
@@ -926821,6 +927666,12 @@
     ]
   },
   {
+    "entry": "yācīyamānā",
+    "definition": [
+      "yācīyamāna: prp. <b>being begged; being asked (by)</b> [√yāc + īya + māna]"
+    ]
+  },
+  {
     "entry": "yādha",
     "definition": [
       "yā + idha",
@@ -927008,6 +927859,12 @@
     "entry": "yāgukhādane",
     "definition": [
       "yāgu + khādane"
+    ]
+  },
+  {
+    "entry": "yāgumadhugoḷakānujānana",
+    "definition": [
+      "yāgumadhugoḷakānujānanā: fem. permitting congee and honey balls [yāgu + madhugoḷaka + anujānanā]"
     ]
   },
   {
@@ -941175,7 +942032,8 @@
   {
     "entry": "ākiñcaññasambhavoti",
     "definition": [
-      "ākiñcaññasambhavo + iti"
+      "ākiñcaññasambhavo + iti",
+      "ākiñcaññasambhava: masc. <b>source of nothingness; origin of emptiness</b> [ākiñcañña + sambhava]"
     ]
   },
   {
@@ -945148,7 +946006,7 @@
   {
     "entry": "ānandabhaddaṁ",
     "definition": [
-      "ānanda + bhaddaṁ"
+      "ānandabhadda: masc. lucky Ānanda; auspicious Ānanda [ānanda + bhadda]"
     ]
   },
   {
@@ -945166,7 +946024,7 @@
   {
     "entry": "ānandabhaddo",
     "definition": [
-      "ānanda + bhaddo"
+      "ānandabhadda: masc. lucky Ānanda; auspicious Ānanda [ānanda + bhadda]"
     ]
   },
   {
@@ -949423,7 +950281,14 @@
   {
     "entry": "ārammaṇesuyeva",
     "definition": [
-      "ārammaṇesu + eva"
+      "ārammaṇesu + eva",
+      "ārammaṇa 1: nt. <b>base; basis; foundation; support</b>; lit. supporting [ā + √lamb + a + aṇa]",
+      "ārammaṇa 2: nt. <b>chance; opportunity</b>; lit. supporting [ā + √lamb + a + aṇa]",
+      "ārammaṇa 3: nt. <b>object; cause; reason</b>; lit. supporting [ā + √lamb + a + aṇa]",
+      "ārammaṇa 4: nt. <b>meditation object; theme of meditation</b>; lit. supporting [ā + √lamb + a + aṇa]",
+      "ārammaṇa 5: nt. <b>object of the senses; sense-object</b>; lit. supporting [ā + √lamb + a + aṇa]",
+      "ārammaṇa 6: adj. <b>based on; founded on; supported by; sustained by; taking as an object</b>; lit. supporting [ā + √lamb + a + aṇa]",
+      "ārammaṇa 7: adj. starting point; lit. supporting [ā + √lamb + a + aṇa]"
     ]
   },
   {
@@ -951349,6 +952214,12 @@
     ]
   },
   {
+    "entry": "ārāmaparikkhepaanujānana",
+    "definition": [
+      "ārāmaparikkhepaanujānanā: fem. permitting the fencing of a monastery [ārāma + parikkhepa + anujānanā]"
+    ]
+  },
+  {
     "entry": "ārāmapavisanasikkhāpada",
     "definition": [
       "ārāmapavisanasikkhāpada: nt. <b>rule about entering monasteries</b> [ārāma + pavisana + sikkhāpada]"
@@ -953045,6 +953916,12 @@
     ]
   },
   {
+    "entry": "āsevayitvā",
+    "definition": [
+      "āsevayitvā: abs. having caused to practise; having caused to cultivate; lit. having caused to associate [ā + √sev + *aya + tvā]"
+    ]
+  },
+  {
     "entry": "āsevitabbadhammasutta",
     "definition": [
       "āsevitabbadhammasutta: nt. Aṅguttara Nikāya 10.194 (AN10.194)"
@@ -953495,8 +954372,8 @@
   {
     "entry": "āsāḷhiyā",
     "definition": [
-      "āsāḷhi: fem. full-moon day in the month āsāḷha; the month āsāḷha",
-      "āsāḷhī: adj. connected with āsāḷha constellation"
+      "āsāḷhi: fem. full-moon day in the month āsāḷha; the month āsāḷha [āsāḷha]",
+      "āsāḷhī: adj. connected with āsāḷha constellation [āsāḷha]"
     ]
   },
   {
@@ -958099,6 +958976,12 @@
     ]
   },
   {
+    "entry": "āḷambo",
+    "definition": [
+      "āḷamba: masc. kind of drum; lit. hanging [ā + √lamb + a]"
+    ]
+  },
+  {
     "entry": "āḷavakassa",
     "definition": [
       "āḷavaka: adj. <b>from Āḷavī; living in Āḷavī</b>; lit. connected with forest [aṭavī + *aka]"
@@ -958747,6 +959630,12 @@
     "entry": "īsakaggapavellitā",
     "definition": [
       "īsaka + agga + pava + illi + tā"
+    ]
+  },
+  {
+    "entry": "īsakampoṇe",
+    "definition": [
+      "īsakampoṇa: adj. <b>slightly sloping</b> [īsakaṁ + poṇa]"
     ]
   },
   {
@@ -961982,7 +962871,7 @@
   {
     "entry": "ṭhānasatesu",
     "definition": [
-      "ṭhāna + satesu"
+      "ṭhānasata: nt. one hundred places [ṭhāna + sata]"
     ]
   },
   {
